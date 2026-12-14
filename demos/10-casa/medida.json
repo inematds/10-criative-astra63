@@ -1,0 +1,15 @@
+{
+ "demo": "10-casa",
+ "modelo": "gpt-6.3-astra",
+ "esforco": "xhigh",
+ "saida": 0,
+ "minutos": 26.3,
+ "tokens": {
+  "input_tokens": 9498322,
+  "cached_input_tokens": 9357952,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 56124,
+  "reasoning_output_tokens": 7233
+ },
+ "video_s": "38.000000"
+}

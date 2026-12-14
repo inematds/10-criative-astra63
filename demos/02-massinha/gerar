@@ -1,0 +1,18 @@
+#!/bin/bash
+# Executar a partir desta pasta. Não usa a rede.
+set -euo pipefail
+mkdir -p arte cenas voz revisao quadros
+if [[ ${1:-} = "modelar" ]]; then
+  python3 massa.py
+  for plano in "peixe 0 84" "polipo 0 52" "plancton 0 12" "alga 0 24" "siri 0 16" jardim arco frente colonia acucar calice tecido pergunta; do
+    read -r nome inicio fim <<< "$plano"
+    bash rodar "$nome" "${inicio:-0}" "${fim:-1}" salvar refazer
+  done
+fi
+python3 falas.py
+python3 som.py
+bash compor forcar
+blender -b --factory-startup -t 4 --python-exit-code 1 -P montagem.py
+bash exportar
+~/projetos/wifi/scripts/fila-vaga gpu astra10 -- timeout -k 8 630 python3 conferir.py
+cp quadros/0034.jpg capa.jpg

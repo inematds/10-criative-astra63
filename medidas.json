@@ -1,0 +1,90 @@
+{
+ "data": "2026-12-13",
+ "modelo": "gpt-6.3-astra",
+ "tentativas_por_demo": 1,
+ "total_min": 210.9,
+ "cota_semanal_antes": 36,
+ "cota_semanal_depois": 45,
+ "demos": [
+  {
+   "id": "01-corrida",
+   "titulo": "Corrida que vira 2D no meio da volta",
+   "esforco": "xhigh",
+   "minutos": 23.5,
+   "video_s": 29.2,
+   "joga": true
+  },
+  {
+   "id": "02-massinha",
+   "titulo": "Aula de ciência em massinha",
+   "esforco": "xhigh",
+   "minutos": 24.1,
+   "video_s": 45.0,
+   "joga": false
+  },
+  {
+   "id": "03-lancamento",
+   "titulo": "Filme de lançamento",
+   "esforco": "xhigh",
+   "minutos": 18.2,
+   "video_s": 36.0,
+   "joga": false
+  },
+  {
+   "id": "04-comedia",
+   "titulo": "Desenho animado com piada",
+   "esforco": "high",
+   "minutos": 13.0,
+   "video_s": 45.0,
+   "joga": false
+  },
+  {
+   "id": "05-site",
+   "titulo": "Site a partir de uma imagem",
+   "esforco": "high",
+   "minutos": 16.8,
+   "video_s": 28.1,
+   "joga": true
+  },
+  {
+   "id": "06-sala",
+   "titulo": "Sala em 3D a partir de uma foto",
+   "esforco": "xhigh",
+   "minutos": 27.7,
+   "video_s": 21.3,
+   "joga": false
+  },
+  {
+   "id": "07-console",
+   "titulo": "Produto que se desmonta ao rolar a página",
+   "esforco": "xhigh",
+   "minutos": 19.8,
+   "video_s": 30.0,
+   "joga": true
+  },
+  {
+   "id": "08-egito",
+   "titulo": "Voo por uma cidade antiga",
+   "esforco": "xhigh",
+   "minutos": 24.0,
+   "video_s": 28.0,
+   "joga": false
+  },
+  {
+   "id": "09-pixel",
+   "titulo": "Explicação em pixel art",
+   "esforco": "xhigh",
+   "minutos": 17.5,
+   "video_s": 45.0,
+   "joga": false
+  },
+  {
+   "id": "10-casa",
+   "titulo": "Casa para explorar andando",
+   "esforco": "xhigh",
+   "minutos": 26.3,
+   "video_s": 38.0,
+   "joga": true
+  }
+ ]
+}

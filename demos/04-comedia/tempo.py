@@ -1,0 +1,35 @@
+# entrada, duração final, corte do arquivo original, fator de altura
+cortes={
+ 'b1fim':(.12,2.08,2.01,1.03),'v1':(2.34,4.02,4.12,.794),
+ 'b2':(6.55,1.18,1.11,1.03),'v2':(8.18,2.81,2.43,.794),
+ 'b3':(11.24,.63,.56,1.03),'v3':(12.15,1.69,1.55,.794),
+ 'v4':(14.41,2.37,2.18,.794),'b4':(17.25,2.21,1.98,1.03),
+ 'v5fim':(20.31,5.04,5.14,.794),'b5':(25.94,2.01,1.83,1.03),
+ 'v6':(29.02,1.47,1.32,.794),'p1':(31.02,2.91,2.34,.703),
+ 'b6':(34.43,.95,.81,1.03),'p2':(35.74,2.94,2.04,.703),
+ 'p3':(39.21,1.27,.965,.703),'v7':(40.99,1.49,1.24,.794),
+ 'p4':(42.87,1.26,1.18,.703)
+}
+subs=[
+(.12,2.27,'b','Vico, pede uma pizza. Tô com fome.'),
+(2.34,3.81,'v','Cronometra, Bia.'),
+(3.81,6.46,'v','Minha inteligência artificial vai humilhar a sua!'),
+(6.55,7.94,'b','A minha já pediu.'),
+(8.18,11.07,'v','A minha simulou um bilhão de tomates!'),
+(11.23,11.99,'b','E aí?'),
+(12.14,13.97,'v','Eles votaram contra.'),
+(14.41,16.97,'v','Relaxa! Dobrei o espaço-tempo.'),
+(17.22,19.62,'b','Vico, você dobrou a pizzaria!'),
+(20.31,21.21,'v','Plano C!'),
+(21.21,23.30,'v','Abri um portal pro universo'),
+(23.30,25.60,'v','onde a pizza chega antes da fome!'),
+(25.92,28.11,'b','Você leu de que lado é a entrega?'),
+(29.02,30.57,'v','Chegou! Ganhei!'),
+(31.01,32.2,'p','Ganhou o quê?'),
+(32.2,34.13,'p','Quem fez o pedido fui eu!'),
+(34.38,35.47,'b','Pediu o quê?'),
+(35.74,37.24,'p','Dois fundadores.'),
+(37.24,38.82,'p','Uma competente.'),
+(39.18,40.48,'p','E um de brinde.'),
+(40.99,42.58,'v','Eu sou o brinde?'),
+(42.86,44.18,'p','Dá pra trocar?')]

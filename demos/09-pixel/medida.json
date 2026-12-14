@@ -1,0 +1,15 @@
+{
+ "demo": "09-pixel",
+ "modelo": "gpt-6.3-astra",
+ "esforco": "xhigh",
+ "saida": 0,
+ "minutos": 17.5,
+ "tokens": {
+  "input_tokens": 2703340,
+  "cached_input_tokens": 2594048,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 39464,
+  "reasoning_output_tokens": 5125
+ },
+ "video_s": "45.000000"
+}

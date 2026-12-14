@@ -1,0 +1,3 @@
+Crie um vídeo explicativo de 45 segundos, 16:9, em animação de massinha, sobre a vida secreta dos recifes de coral, seguindo um peixinho curioso numa aventura. Bichos modelados à mão, corais coloridos, textura de massinha com marcas de dedo, movimento de stop motion (animado em 12 quadros por segundo), luz submarina de cinema, sombras suaves, partículas flutuando, narração divertida e transições mágicas que deixem a ciência fácil de entender. A ciência precisa estar certa. Use Blender. Construa tudo do zero.
+
+Faça o peixe soltar uma pergunta nos três primeiros segundos e mostre a resposta na imagem antes de o narrador explicar.

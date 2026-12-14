@@ -1,0 +1,5 @@
+#!/bin/bash
+set -e
+for ((inicio=0;inicio<540;inicio+=180)); do
+ ~/projetos/wifi/scripts/fila-vaga gpu astra10 -- timeout --kill-after=8 690 python3 filme.py render "$inicio" "$((inicio+180))" "$@"
+done

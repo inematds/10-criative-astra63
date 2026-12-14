@@ -1,0 +1,15 @@
+{
+ "demo": "01-corrida",
+ "modelo": "gpt-6.3-astra",
+ "esforco": "xhigh",
+ "saida": 0,
+ "minutos": 23.5,
+ "tokens": {
+  "input_tokens": 7782279,
+  "cached_input_tokens": 7678336,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 52494,
+  "reasoning_output_tokens": 6618
+ },
+ "video_s": "29.166667"
+}

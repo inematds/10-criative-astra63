@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eu
+for grupo in '0 120' '120 240' '240 325'; do
+ ~/projetos/wifi/scripts/fila-vaga gpu astra10 -- timeout -k 8 680 python3 filme.py render forcar $grupo
+done
+~/projetos/wifi/scripts/fila-vaga gpu astra10 -- timeout -k 8 680 python3 filme.py render forcar lista 329 353 377 401 425 449 473 497
+~/projetos/wifi/scripts/fila-vaga gpu astra10 -- timeout -k 8 680 python3 filme.py render forcar 483 540
+bash exportar
+~/projetos/wifi/scripts/fila-vaga gpu astra10 -- timeout -k 8 650 python3 conferir.py

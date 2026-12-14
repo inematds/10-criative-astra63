@@ -1,0 +1,15 @@
+{
+ "demo": "04-comedia",
+ "modelo": "gpt-6.3-astra",
+ "esforco": "high",
+ "saida": 0,
+ "minutos": 13.0,
+ "tokens": {
+  "input_tokens": 2576858,
+  "cached_input_tokens": 2515840,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 25752,
+  "reasoning_output_tokens": 2293
+ },
+ "video_s": "45.000000"
+}

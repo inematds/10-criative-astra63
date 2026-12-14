@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcf7f2">
+<title>Vai Já — Entregas expressas</title>
+<link rel="icon" href="marca.svg"><link rel="stylesheet" href="src/site.css">
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22c0-3-8-7-8-13a8 8 0 1 1 16 0c0 6-8 10-8 13z" fill="currentColor"/><circle cx="12" cy="9" r="5" stroke="none" fill="#fff"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="m1 6 11-5 11 5v12l-11 5-11-5zM1 6l11 5 11-5M12 11v12M6.5 3.5l11 5v4m0-9-11 5"/></symbol>
+<symbol id="gps" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol>
+</svg>
+<header>
+<a href="./" aria-label="Vai Já, início"><img src="marca.svg" alt="Vai Já"></a>
+<nav id="links">
+<button data-do="how">Como funciona</button>
+<div class="wrap"><button id="services" aria-expanded="false" aria-controls="options">Serviços <svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></button>
+<div id="options" hidden><button data-do="express">Entrega expressa</button><button data-do="scheduled">Entrega agendada</button></div></div>
+<button data-do="help">Ajuda</button>
+</nav>
+<div class="actions">
+<button data-do="track" aria-label="Rastrear pedido"><svg><use href="#box"/></svg><span>Rastrear pedido</span></button>
+<button class="pill" data-do="login"><span>Entrar</span><svg><use href="#arrow"/></svg></button>
+<button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
+</div>
+</header>
+<main>
+<section>
+<div class="eyebrow" id="category">Entregas expressas</div>
+<h1><img src="titulo.svg" alt="Sua entrega, vai já."></h1>
+<p>Envie pacotes pela cidade com rapidez,<br> segurança e rastreamento em tempo real.</p>
+<form id="route" autocomplete="off">
+<label><i></i><input id="from" aria-label="Endereço de coleta" placeholder="Endereço de coleta" required maxlength="90"><button type="button" aria-label="Escolher ponto de coleta" title="Escolher ponto de coleta" data-do="address"><svg><use href="#gps"/></svg></button></label>
+<label><svg><use href="#pin"/></svg><input id="to" aria-label="Endereço de entrega" placeholder="Endereço de entrega" required maxlength="90"></label>
+<button class="cta">Calcular entrega <svg><use href="#arrow"/></svg></button>
+</form>
+</section>
+<div id="stage"><canvas id="scene" role="img" aria-label="Galpão com esteira de encomendas e van da Vai Já"></canvas></div>
+<div class="controls" aria-label="Ângulos da cena">
+<button aria-label="Vista anterior" data-step="-1"><svg><use href="#arrow"/></svg></button>
+<div id="dots"><button aria-label="Visão geral" aria-current="true"></button><button aria-label="Na esteira"></button><button aria-label="Na rua"></button></div>
+<button aria-label="Próxima vista" data-step="1"><svg><use href="#arrow"/></svg></button>
+</div>
+</main>
+<dialog aria-labelledby="heading"><button class="close" aria-label="Fechar" data-do="close">×</button><div id="content"></div></dialog>
+<script type="module" src="src/site.js"></script>
+<script type="module" src="src/cena.js"></script>
+</body></html>

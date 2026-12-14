@@ -1,0 +1,17 @@
+b1|Vico, pede uma pizza. Tô com fome.
+v1|Cronometra, Bia. Minha inteligência artificial vai humilhar a sua!
+b2|A minha já pediu.
+v2|A minha simulou um bilhão de tomates!
+b3|E aí?
+v3|Eles votaram contra.
+v4|Relaxa! Dobrei o espaço-tempo.
+b4|Vico, você dobrou a pizzaria!
+v5|Plano C! Abri um portal pro universo onde a pizza chega antes da fome!
+b5|Você leu de que lado é a entrega?
+v6|Chegou! Ganhei!
+p1|Ganhou o quê? Quem fez o pedido fui eu!
+b6|Pediu o quê?
+p2|Dois fundadores. Uma competente.
+p3|E um de brinde.
+v7|Eu sou o brinde?
+p4|Dá pra trocar?

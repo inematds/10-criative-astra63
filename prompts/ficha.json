@@ -1,0 +1,92 @@
+[
+ {
+  "id": "01-corrida",
+  "titulo": "Corrida que vira 2D no meio da volta",
+  "esforco": "xhigh",
+  "anexe": "nada, só texto",
+  "uso_com_cliente": "Jogo de uma volta para um evento ou patrocinador de automobilismo.",
+  "como_conferir": "Segure a tecla de direção durante a troca de câmera: o carro tem de continuar na pista.",
+  "segundo_pedido": "Mantenha velocidade e direção contínuas quando a câmera trocar. Deixe o contador de voltas visível nas duas vistas, para ficar claro que é a mesma corrida."
+ },
+ {
+  "id": "02-massinha",
+  "titulo": "Aula de ciência em massinha",
+  "esforco": "xhigh",
+  "anexe": "nada, só texto",
+  "uso_com_cliente": "Aula curta para aquário, escola ou museu.",
+  "como_conferir": "Mostre a uma criança e pergunte o que o peixe descobriu.",
+  "segundo_pedido": "Faça o peixe soltar uma pergunta nos três primeiros segundos e mostre a resposta na imagem antes de o narrador explicar."
+ },
+ {
+  "id": "03-lancamento",
+  "titulo": "Filme de lançamento",
+  "esforco": "xhigh",
+  "anexe": "nada, só texto",
+  "uso_com_cliente": "Teaser de lançamento: troque o título pelo nome do produto do cliente.",
+  "como_conferir": "Veja no celular: dá tempo de ler o nome no final?",
+  "segundo_pedido": "Faça uma versão de 15 segundos para a página do produto. O último movimento da cena deve virar o logotipo, e o nome fica dois segundos parado."
+ },
+ {
+  "id": "04-comedia",
+  "titulo": "Desenho animado com piada",
+  "esforco": "high",
+  "anexe": "nada, só texto",
+  "uso_com_cliente": "Anúncio curto para delivery, com dois personagens seus e um desafio ridículo.",
+  "como_conferir": "Cada reação vem depois da fala que a provoca?",
+  "segundo_pedido": "Dê meio segundo de silêncio para quem perdeu reagir e mantenha os dois personagens no quadro quando a pizza chegar."
+ },
+ {
+  "id": "05-site",
+  "titulo": "Site a partir de uma imagem",
+  "esforco": "high",
+  "anexe": "imagem da página (sua ou autorizada)",
+  "uso_com_cliente": "Protótipo de página inicial para uma transportadora ou loja.",
+  "como_conferir": "Compare cena, título e formulário com a imagem, no computador e no celular.",
+  "segundo_pedido": "Em 390 pixels de largura, ponha o formulário de coleta acima da cena e deixe os dois campos de endereço visíveis, sem rolagem lateral."
+ },
+ {
+  "id": "06-sala",
+  "titulo": "Sala em 3D a partir de uma foto",
+  "esforco": "xhigh",
+  "anexe": "foto do ambiente",
+  "uso_com_cliente": "Prévia de um projeto para arquiteto ou designer de interiores.",
+  "como_conferir": "Acerte primeiro o ângulo da foto; só depois mova a câmera.",
+  "segundo_pedido": "Renderize primeiro no mesmo ângulo da foto. Depois mova a câmera um metro em direção à janela, sem tirar do lugar sofá, tapete e luminária."
+ },
+ {
+  "id": "07-console",
+  "titulo": "Produto que se desmonta ao rolar a página",
+  "esforco": "xhigh",
+  "anexe": "nada, só texto",
+  "uso_com_cliente": "Página de produto para uma marca de eletrônicos, com o aparelho dela.",
+  "como_conferir": "Role de volta: as peças encaixam? Meça os quadros por segundo no celular.",
+  "segundo_pedido": "Com o produto montado, as setas do teclado controlam o jogo. Quando a pessoa sair do jogo, devolva o controle para a página."
+ },
+ {
+  "id": "08-egito",
+  "titulo": "Voo por uma cidade antiga",
+  "esforco": "xhigh",
+  "anexe": "nada, só texto",
+  "uso_com_cliente": "Sobrevoo para canal de história, museu ou turismo.",
+  "como_conferir": "Peça a alguém da área para conferir os detalhes de época antes de narrar.",
+  "segundo_pedido": "Faça antes uma prévia em baixa resolução do caminho do rio até o mercado. Segure a cena do mercado por quatro segundos antes de entrar no templo."
+ },
+ {
+  "id": "09-pixel",
+  "titulo": "Explicação em pixel art",
+  "esforco": "xhigh",
+  "anexe": "nada, só texto",
+  "uso_com_cliente": "Série de vídeos curtos sobre a ciência das coisas do dia a dia.",
+  "como_conferir": "Confira como o aparelho funciona de verdade antes de escrever a virada.",
+  "segundo_pedido": "Congele por um instante no primeiro aperto do botão. Corte para o controlador e mostre com um rótulo o que mudou antes do segundo aperto."
+ },
+ {
+  "id": "10-casa",
+  "titulo": "Casa para explorar andando",
+  "esforco": "xhigh",
+  "anexe": "foto da casa (aqui rodou só com texto)",
+  "uso_com_cliente": "Visita virtual para um anúncio de imóvel.",
+  "como_conferir": "Teste escada, portas e se a câmera atravessa parede.",
+  "segundo_pedido": "Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das paredes e teste o caminho inteiro, da entrada até a varanda."
+ }
+]

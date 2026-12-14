@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0634cc">
+<title>INEMA POCKET • Console portátil</title>
+<link rel="stylesheet" href="estilo.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<main id="vitrine" aria-label="INEMA POCKET, console portátil interativo em 3D">
+  <canvas id="fundo" aria-hidden="true"></canvas>
+  <canvas id="console" aria-label="Console em 3D. Use as setas para mover, espaço para jogar e P para pausar."></canvas>
+  <div class="moldura" aria-hidden="true"></div>
+  <header>
+    <div class="marca">
+      <svg viewBox="0 0 22 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4 0h2v2H4zM16 0h2v2h-2zM6 2h2v2h6V2h2v2h2v2h2v2h2v6h-2v-4h-2v4h-4v-2H8v2H4v-4H2v4H0V8h2V6h2V4h2zM6 7v3h3V7zm7 0v3h3V7zM2 14h2v2H2zm16 0h2v2h-2z"/></svg>
+      <span>INEMA</span>
+    </div>
+    <div class="ferramentas">
+      <button id="som" aria-pressed="false" aria-label="Ativar som" title="Ativar som">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3Z" fill="currentColor" stroke-width="1.2"/><path class="mudo" d="m16 10 5 5m0-5-5 5"/><path class="ondas" d="M16 9q2.5 3 0 6M19 6q5.5 6 0 12"/></svg>
+        SOM <i></i>
+      </button>
+      <button id="tela" title="Tela cheia" aria-label="Tela cheia">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+      </button>
+    </div>
+  </header>
+  <section id="inicio">
+    <div class="chamada">
+      <div class="kicker"><i></i><i></i><i></i>CONSOLE PORTÁTIL</div>
+      <h1 aria-label="INEMA POCKET"><svg id="titulo" viewBox="0 0 422 187" aria-hidden="true"></svg></h1>
+    </div>
+    <nav aria-label="Jogos disponíveis">
+      <div class="legenda">SELECIONE O JOGO</div>
+      <button class="jogo" aria-pressed="true" title="Jogar Órbita Zero (1)">
+        <canvas width="21" height="21"></canvas><span>Órbita Zero</span><i></i>
+      </button>
+      <button class="jogo" aria-pressed="false" title="Jogar Salto Lunar (2)">
+        <canvas width="21" height="21"></canvas><span>Salto Lunar</span><i></i>
+      </button>
+    </nav>
+  </section>
+  <aside id="ajuda" aria-label="Controles do jogo">
+    <div class="teclas" id="mover">
+      <div class="legenda">MOVER</div>
+      <div class="linha"><kbd data-key="ArrowLeft"></kbd><kbd data-key="ArrowUp"></kbd><kbd data-key="ArrowDown"></kbd><kbd data-key="ArrowRight"></kbd></div>
+    </div>
+    <div class="teclas" id="acao">
+      <div class="legenda">ATIRAR</div>
+      <div class="linha"><kbd data-key="Space">ESPAÇO</kbd></div>
+    </div>
+    <div class="teclas" id="pausa">
+      <div class="legenda">PAUSAR</div>
+      <div class="linha"><kbd data-key="KeyP">P</kbd></div>
+    </div>
+  </aside>
+  <footer>
+    <div class="fig"><b>FIG. <span id="numero">01</span></b><span id="vista">Vista frontal</span></div>
+    <button id="rolar" aria-label="Desmontar o console">
+      <svg viewBox="0 0 18 22" aria-hidden="true"><path d="M2 4l7 7 7-7M2 11l7 7 7-7"/></svg>
+      <span>Role para desmontar</span>
+    </button>
+    <div class="progresso">
+      <button id="voltar" aria-label="Vista frontal" title="Vista frontal">01</button>
+      <div id="trilho"><i></i></div>
+      <button id="abrir" aria-label="Vista explodida" title="Vista explodida">02</button>
+    </div>
+  </footer>
+</main>
+<script type="module" src="src/site.js"></script>
+</body>
+</html>

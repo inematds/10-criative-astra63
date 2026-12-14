@@ -1,0 +1,15 @@
+{
+ "demo": "08-egito",
+ "modelo": "gpt-6.3-astra",
+ "esforco": "xhigh",
+ "saida": 0,
+ "minutos": 24.0,
+ "tokens": {
+  "input_tokens": 5094889,
+  "cached_input_tokens": 5021056,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 50596,
+  "reasoning_output_tokens": 5455
+ },
+ "video_s": "28.000000"
+}

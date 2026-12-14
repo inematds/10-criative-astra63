@@ -1,0 +1,5 @@
+#!/bin/bash
+set -e
+nome="$1"; shift
+~/projetos/wifi/scripts/fila-vaga gpu astra10 -- timeout --kill-after=8 690 blender -b --factory-startup -t 17 --python-exit-code 1 -P recife.py -- "$nome" "$@" > "arte/$nome.log" 2>&1 || { tail -26 "arte/$nome.log"; exit 1; }
+tail -6 "arte/$nome.log"

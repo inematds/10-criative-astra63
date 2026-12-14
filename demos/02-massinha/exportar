@@ -1,0 +1,5 @@
+#!/bin/bash
+set -euo pipefail
+~/projetos/wifi/scripts/fila-vaga gpu astra10 -- timeout --kill-after=8 690 ffmpeg -y -nostdin -loglevel warning -nostats -framerate 12 -start_number 0 -i quadros/%04d.jpg -i voz/mix.wav -i voz/legendas.srt -map 0:v:0 -map 1:a:0 -map 2:s:0 -vf 'fps=30:round=near,scale=in_range=full:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709:flags=lanczos+accurate_rnd,format=yuv420p' -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:v libx264 -preset fast -crf 15 -threads 12 -g 60 -pix_fmt yuv420p -c:a aac -b:a 256k -ar 48000 -ac 2 -af volume=-1dB -c:s mov_text -disposition:s:0 0 -metadata:s:a:0 language=por -metadata:s:s:0 language=por -metadata:s:s:0 handler_name='Português do Brasil' -metadata title='Pingo e a vida secreta dos recifes de coral' -movflags +faststart -t 45 demo.mp4 2>revisao/ffmpeg.log
+ffprobe -v error -show_entries format=duration,size:stream=index,codec_name,width,height,pix_fmt,r_frame_rate,duration,nb_frames,sample_rate,channels -of json demo.mp4 > revisao/ffprobe.json
+cat revisao/ffprobe.json

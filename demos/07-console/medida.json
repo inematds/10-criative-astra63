@@ -1,0 +1,15 @@
+{
+ "demo": "07-console",
+ "modelo": "gpt-6.3-astra",
+ "esforco": "xhigh",
+ "saida": 0,
+ "minutos": 19.8,
+ "tokens": {
+  "input_tokens": 3700492,
+  "cached_input_tokens": 3637120,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 42099,
+  "reasoning_output_tokens": 7467
+ },
+ "video_s": "30.000000"
+}

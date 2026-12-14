@@ -1,0 +1,3 @@
+Primeiro, crie com image_gen a imagem referencia.png: foto de arquitetura de uma sala de estar aconchegante com área de jantar ao fundo, madeira, tapete estampado, sofá claro e luminária redonda. Depois recrie esse ambiente no Blender como cena 3D hiper-realista, batendo disposição, móveis, cores, proporções, decoração e ângulo de câmera. Materiais fisicamente corretos, trama do tecido, veio da madeira, reflexos, sombras de contato e iluminação global (Cycles). No demo.mp4: a referência ao lado do render no mesmo ângulo e depois um passeio de câmera do sofá até a mesa de jantar. Construa tudo do zero.
+
+Renderize primeiro no mesmo ângulo da foto. Depois mova a câmera um metro em direção à janela, sem tirar do lugar sofá, tapete e luminária.

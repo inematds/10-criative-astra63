@@ -1,0 +1,15 @@
+REGRAS DESTA RODADA (valem acima de qualquer preferência sua)
+- Trabalhe só dentro da pasta atual. Não leia nem altere outras pastas, exceto chamar as ferramentas citadas aqui.
+- Construa tudo do zero. Nenhuma marca, logotipo, personagem, jogo ou nome de terceiros: tudo original.
+- Textos na tela e fala em português do Brasil, com acentos corretos. Pode assinar "INEMA".
+- PROIBIDO: qualquer API externa ou chave; baixar modelo de IA; ollama, docker, hf download; pip install de torch/diffusers/whisper; git push; publicar qualquer coisa; apagar arquivo fora desta pasta.
+- Permitido: Blender 4.0.2 (`blender -b`), Python, Node 20+, ffmpeg, Playwright/Chromium já instalados, three.js via npm dentro desta pasta, e a sua geração de imagem (image_gen).
+- Render pesado (Blender ou captura longa) sempre por: ~/projetos/wifi/scripts/fila-vaga gpu astra10 -- <comando>, em trechos de no máximo 12 minutos cada.
+- Voz (só se a demo tem fala): ~/projetos/wifi/scripts/fila-vaga gpu astra10-voz -- python3 ~/projetos/inemavox/tts_direct.py --text "..." --lang pt --engine chatterbox --ref ~/projetos/timesmkt3/media/voice-refs/rachel.wav --outdir <pasta>. Outra voz possível: bella.wav na mesma pasta. Mude tom/velocidade com ffmpeg para criar personagens.
+- Música e efeitos: sintetize com código (numpy/WebAudio). Nada baixado.
+ENTREGA OBRIGATÓRIA na pasta atual:
+- demo.mp4: 1920x1080, 30 fps, H.264 yuv420p, com áudio AAC. Se for jogo ou site, grave uma sessão real jogando/navegando, de 20 a 40 s, mostrando todos os momentos pedidos.
+- capa.jpg 1920x1080: o melhor quadro.
+- Se for jogo ou site: index.html que abre por servidor estático (sem build em tempo de uso), com os arquivos necessários ao lado.
+- NOTAS.md: o que fez, como rodar, o que ficou fraco ou falhou (honesto, sem enfeitar).
+Antes de terminar: extraia quadros do demo.mp4, olhe cada um e corrija tela vazia, texto cortado, objeto atravessado ou movimento travado. Confira com ffprobe.
