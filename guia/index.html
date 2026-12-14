@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 Criative Astra 6.3: um texto vira jogo, filme ou site</title>
+<meta name="description" content="Você tem a ideia e não sabe programar nem animar. Copie um destes dez pedidos, cole no GPT-6.3 Astra e receba jogo, filme ou site. Grátis no INEMA.">
+<meta property="og:title" content="Um texto vira jogo, filme ou site no GPT-6.3 Astra">
+<meta property="og:description" content="Dez pedidos testados, com o resultado para ver e jogar. Grátis no inema.club.">
+<meta property="og:image" content="https://inematds.github.io/10-criative-astra63/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/10-criative-astra63/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/10-criative-astra63/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/10-criative-astra63/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+.scan .tela{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000}
+.scan .tela img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scan .tela img[data-at]{opacity:0;transition:opacity .35s}.scan .tela img[data-at].on{opacity:1}.scan .tela img[data-at="0"]{opacity:1}
+.acoes{display:flex;flex-wrap:wrap;gap:10px}.publicos{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.ver{border:1px solid var(--line);border-radius:12px;padding:10px 14px}.ver summary{cursor:pointer;font-weight:600;min-height:32px;display:flex;align-items:center}
+.ver pre{white-space:pre-wrap;overflow-wrap:anywhere;font:400 .86rem/1.6 ui-monospace,Menlo,Consolas,monospace;margin:10px 0}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🎨 10 Criative Astra</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">10 pedidos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">10 Criative</span> <span class="esp">pedidos prontos para o GPT-6.3 Astra</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Você descreve a ideia.</span> <span class="l">O Astra constrói.</span> <span class="l">Sai jogo, filme ou site.</span></span>
+</h1>
+<p class="lead">Você tem a ideia, mas não sabe programar nem animar. Aqui estão dez pedidos prontos para o GPT-6.3 Astra, a IA da OpenAI. Rodamos os dez e cada um virou um resultado que você pode ver, e quatro deles dá para usar no navegador. Copie um, troque o tema pelo seu e comece.</p>
+</div>
+<figure class="f2"><img alt="Dez quadros reais dos resultados: corrida, massinha, filme, comédia, site, sala, console, Egito, pixel art e casa" height="900" src="assets/banner.jpg" width="1600"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar o pedido e começar</a>
+<a class="btn ghost" href="../kit/../demos/01-corrida/">Jogar a corrida agora</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>O kit é grátis. Você usa a sua própria conta do Codex.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Não precisa programar: o pedido é um texto em português.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Dez resultados em dez pedidos, sem refazer nenhum, em 13/12/2026.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Casa turquesa à beira-mar, em 3D, criada a partir de um pedido" height="720" src="assets/hero.jpg" width="1280"/></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">Em uma frase</p>
+<p class="frase"><strong>Você quer transformar uma ideia em algo que dá para mostrar, sem contratar uma equipe.</strong> Este kit gratuito traz três coisas:</p>
+<ul class="tres-j">
+<li>os dez pedidos completos, em português, para copiar;</li>
+<li>o resultado de cada um, com vídeo, e quatro para usar no navegador;</li>
+<li>um segundo pedido de ajuste e uma ideia de uso com cliente para cada um.</li>
+</ul>
+<p class="mut">Os pedidos rodam no Codex, o programa da OpenAI em que a IA cria arquivos no seu computador.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quem</p>
+<h2>É para você se…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Cena do desenho animado da pizza" class="quem-img" height="507" loading="lazy" src="assets/quem-criador.jpg" width="760"/>
+<h3>Você cria vídeos</h3>
+<p>Você quer uma abertura, um desenho ou uma animação que ninguém mais tem, sem banco de imagens.</p>
+<p class="usa">Usa: filme, comédia e pixel art</p></article>
+<article class="pub"><img alt="Página do serviço de entregas criada pelo Astra" class="quem-img" height="507" loading="lazy" src="assets/quem-negocio.jpg" width="760"/>
+<h3>Você vende ou atende clientes</h3>
+<p>Você quer chegar na reunião com algo funcionando na tela, não com um slide.</p>
+<p class="usa">Usa: site, console, sala e casa</p></article>
+<article class="pub"><img alt="Peixe e coral de massinha" class="quem-img" height="507" loading="lazy" src="assets/quem-professor.jpg" width="760"/>
+<h3>Você ensina</h3>
+<p>Você quer uma aula curta que a turma veja até o fim.</p>
+<p class="usa">Usa: massinha, Egito e pixel art</p></article>
+<article class="pub"><img alt="Console portátil em desenho técnico" class="quem-img" height="507" loading="lazy" src="assets/quem-curioso.jpg" width="760"/>
+<h3>Você quer ver do que a IA é capaz</h3>
+<p>Você quer um primeiro projeto que impressione já no primeiro dia.</p>
+<p class="usa">Usa: corrida e console</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Três etapas: você copia o pedido, o Astra constrói, você confere e ajusta" height="900" loading="lazy" src="assets/banner-grade.jpg" width="1600"/></figure>
+<hr class="risco"/>
+<p class="kicker">Como funciona</p>
+<h2>Do texto ao resultado, em 3 passos</h2>
+<p class="sub">Nos nossos testes, cada resultado levou de 13 a 28 minutos.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Você escolhe e cola</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Copia um dos dez pedidos, troca o tema pelo seu e cola no Codex, numa pasta vazia.</p></div>
+<p class="porque"><span>Por quê</span> A pasta vazia evita que a IA misture o projeto com arquivos seus.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>O Astra constrói e testa</h3></header>
+<div class="quem"><span class="tag ia">A IA</span><p>Escreve o código, desenha, monta o som e olha o próprio resultado antes de entregar.</p></div>
+<p class="porque"><span>Por quê</span> O pedido manda conferir. Sem isso, a IA pode dizer que terminou com uma tela vazia.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>Você confere e pede um ajuste</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Abre o resultado, faz o teste indicado no pedido e cola o segundo pedido se algo não ficou bom.</p></div>
+<p class="porque"><span>Por quê</span> Um ajuste de cada vez mostra o que melhorou.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Os 10 pedidos</p>
+<h2>Veja o resultado, jogue e copie</h2>
+<p class="sub">Todas as imagens são quadros reais do que o Astra entregou. Nomes, marcas e personagens são inventados.</p>
+<div class="jeitos-l">
+<article class="jeito-l" id="d01">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Corrida que vira 2D no meio da volta"><img src="assets/q/01-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/01-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/01-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/01-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/01-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/01-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Pedido 1</p>
+<h3>Corrida que vira 2D no meio da volta</h3>
+<p class="bom">Você corre em 3D e, sem soltar o volante, a pista vira um jogo 2D visto de cima.</p>
+<p>O jogo tem derrapagem, turbo, itens e minimapa. A direção ajuda você a seguir a pista e o jogo foi testado no teclado; os botões de toque são experimentais.</p>
+<p class="analogia"><b>Onde usar:</b> Jogo de uma volta para um evento ou patrocinador de automobilismo. <b>Como conferir:</b> Segure a tecla de direção durante a troca de câmera: o carro tem de continuar na pista.</p>
+<ul class="chips"><li>23,5 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<div class="acoes"><a class="btn" href="../kit/../demos/01-corrida/">Jogar agora</a> <a class="btn ghost" href="../kit/../demos/01-corrida/video.mp4">Ver o vídeo</a></div>
+<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um jogo de corrida 3D de monopostos (estilo fórmula, equipe e carros inventados) que roda no navegador. Cenários ricos e realistas, derrapagem que carrega turbo, itens de poder na pista, obstáculos que se movem e trechos variados. Numa parte da volta, a câmera sobe e o jogo vira, sem corte e sem tirar o controle do jogador, uma corrida 2D clássica vista de cima; depois volta ao 3D. Mostre volta, tempo, velocidade, item e minimapa. Construa tudo do zero.
+
+Mantenha velocidade e direção contínuas quando a câmera trocar. Deixe o contador de voltas visível nas duas vistas, para ficar claro que é a mesma corrida.</pre><p><b>Segundo pedido, para ajustar:</b> Mantenha velocidade e direção contínuas quando a câmera trocar. Deixe o contador de voltas visível nas duas vistas, para ficar claro que é a mesma corrida.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d02">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Aula de ciência em massinha"><img src="assets/q/02-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/02-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/02-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/02-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/02-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/02-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Pedido 2</p>
+<h3>Aula de ciência em massinha</h3>
+<p class="bom">Um peixe pergunta, e o recife de coral responde.</p>
+<p>São 45 segundos de aula com personagens de massinha feitos no Blender, um programa gratuito de 3D, e narração em português. Alguns movimentos se repetem e a boca não acompanha cada som.</p>
+<p class="analogia"><b>Onde usar:</b> Aula curta para aquário, escola ou museu. <b>Como conferir:</b> Mostre a uma criança e pergunte o que o peixe descobriu.</p>
+<ul class="chips"><li>24,1 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../kit/../demos/02-massinha/video.mp4">Ver o vídeo</a></div>
+<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um vídeo explicativo de 45 segundos, 16:9, em animação de massinha, sobre a vida secreta dos recifes de coral, seguindo um peixinho curioso numa aventura. Bichos modelados à mão, corais coloridos, textura de massinha com marcas de dedo, movimento de stop motion (animado em 12 quadros por segundo), luz submarina de cinema, sombras suaves, partículas flutuando, narração divertida e transições mágicas que deixem a ciência fácil de entender. A ciência precisa estar certa. Use Blender. Construa tudo do zero.
+
+Faça o peixe soltar uma pergunta nos três primeiros segundos e mostre a resposta na imagem antes de o narrador explicar.</pre><p><b>Segundo pedido, para ajustar:</b> Faça o peixe soltar uma pergunta nos três primeiros segundos e mostre a resposta na imagem antes de o narrador explicar.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d03">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Filme de lançamento"><img src="assets/q/03-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/03-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/03-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/03-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/03-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/03-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Pedido 3</p>
+<h3>Filme de lançamento</h3>
+<p class="bom">Uma frase digitada vira mar, arraias de luz e uma galáxia.</p>
+<p>O pedido deu liberdade total. As arraias foram ideia do Astra: ninguém pediu. É o modelo para um vídeo de lançamento com o nome do seu produto no final.</p>
+<p class="analogia"><b>Onde usar:</b> Teaser de lançamento: troque o título pelo nome do produto do cliente. <b>Como conferir:</b> Veja no celular: dá tempo de ler o nome no final?</p>
+<ul class="chips"><li>18,2 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../kit/../demos/03-lancamento/video.mp4">Ver o vídeo</a></div>
+<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um filme de apresentação de 30 a 40 segundos sobre a ideia &quot;uma frase vira um universo&quot;, com as ferramentas que preferir. Movimento muito fluido, imagens marcantes, transições sem corte aparente e uma história que leva quem assiste de um único pedido digitado até um universo inteiro. Use letras grandes, elementos 3D, câmera criativa e surpresas visuais. Feche com o título &quot;ASTRA 6.3 · feito com um pedido&quot;. Você tem liberdade total. Me surpreenda.</pre><p><b>Segundo pedido, para ajustar:</b> Faça uma versão de 15 segundos para a página do produto. O último movimento da cena deve virar o logotipo, e o nome fica dois segundos parado.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d04">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Desenho animado com piada"><img src="assets/q/04-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/04-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/04-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/04-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/04-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/04-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Pedido 4</p>
+<h3>Desenho animado com piada</h3>
+<p class="bom">Dois rivais tentam provar qual IA é melhor pedindo uma pizza.</p>
+<p>Roteiro, desenho, vozes e piada saíram do mesmo pedido. As vozes são sintéticas e as frases curtas soam um pouco mecânicas.</p>
+<p class="analogia"><b>Onde usar:</b> Anúncio curto para delivery, com dois personagens seus e um desafio ridículo. <b>Como conferir:</b> Cada reação vem depois da fala que a provoca?</p>
+<ul class="chips"><li>13,0 min para ficar pronto</li><li>raciocínio High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../kit/../demos/04-comedia/video.mp4">Ver o vídeo</a></div>
+<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um desenho animado 2D de 45 segundos, 16:9, com dois fundadores rivais de IA (personagens originais, Vico e Bia) numa comédia de ficção científica caótica. Vico tenta provar que a IA dele é melhor que a da Bia com experimentos cada vez mais absurdos para resolver uma coisa simples: pedir uma pizza. Diálogo afiado em português, rostos exagerados, animação fluida de personagem, metáforas visuais espertas, legenda na tela. História completa, com transições sem emenda e um final engraçado que ninguém espera. Me surpreenda.
+
+Dê meio segundo de silêncio para quem perdeu reagir e mantenha os dois personagens no quadro quando a pizza chegar.</pre><p><b>Segundo pedido, para ajustar:</b> Dê meio segundo de silêncio para quem perdeu reagir e mantenha os dois personagens no quadro quando a pizza chegar.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d05">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Site a partir de uma imagem"><img src="assets/q/05-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/05-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/05-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/05-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/05-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/05-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Pedido 5</p>
+<h3>Site a partir de uma imagem</h3>
+<p class="bom">A imagem de uma página vira um site que funciona.</p>
+<p>A van sai do galpão, as caixas andam na esteira e os campos recebem endereço. Preço e rastreio são de mentira: é um protótipo para mostrar ao cliente, não uma loja pronta.</p>
+<p class="analogia"><b>Onde usar:</b> Protótipo de página inicial para uma transportadora ou loja. <b>Como conferir:</b> Compare cena, título e formulário com a imagem, no computador e no celular.</p>
+<ul class="chips"><li>16,8 min para ficar pronto</li><li>raciocínio High</li></ul>
+<div class="acoes"><a class="btn" href="../kit/../demos/05-site/">Abrir o site</a> <a class="btn ghost" href="../kit/../demos/05-site/video.mp4">Ver o vídeo</a></div>
+<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Primeiro, crie com image_gen a imagem referencia.png: a página inicial de um serviço de entregas inventado chamado &quot;Vai Já&quot;, com cena 3D isométrica de um galpão branco e laranja, esteira com caixas e uma van branca. Depois recrie essa página em código, batendo layout, tipografia, espaçamento, cores e detalhes o mais perto possível da referência, com a cena feita em 3D de verdade e animada: as caixas andam na esteira e a van sai do galpão. Menu, campos e botões funcionam, há efeitos ao passar o mouse e o layout se adapta ao celular. No demo.mp4, comece mostrando a referência ao lado do resultado. Se algo do pedido não bater com a imagem, siga a imagem e anote.
+
+Em 390 pixels de largura, ponha o formulário de coleta acima da cena e deixe os dois campos de endereço visíveis, sem rolagem lateral.</pre><p><b>Segundo pedido, para ajustar:</b> Em 390 pixels de largura, ponha o formulário de coleta acima da cena e deixe os dois campos de endereço visíveis, sem rolagem lateral.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d06">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Sala em 3D a partir de uma foto"><img src="assets/q/06-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/06-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/06-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/06-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/06-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/06-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Pedido 6</p>
+<h3>Sala em 3D a partir de uma foto</h3>
+<p class="bom">Uma foto de sala vira um ambiente em 3D por onde a câmera passeia.</p>
+<p>Primeiro ele acerta o ângulo da foto; depois anda até a mesa. O tecido e a madeira saem mais lisos que na foto, e uma foto só não revela todas as medidas.</p>
+<p class="analogia"><b>Onde usar:</b> Prévia de um projeto para arquiteto ou designer de interiores. <b>Como conferir:</b> Acerte primeiro o ângulo da foto; só depois mova a câmera.</p>
+<ul class="chips"><li>27,7 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../kit/../demos/06-sala/video.mp4">Ver o vídeo</a></div>
+<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Primeiro, crie com image_gen a imagem referencia.png: foto de arquitetura de uma sala de estar aconchegante com área de jantar ao fundo, madeira, tapete estampado, sofá claro e luminária redonda. Depois recrie esse ambiente no Blender como cena 3D hiper-realista, batendo disposição, móveis, cores, proporções, decoração e ângulo de câmera. Materiais fisicamente corretos, trama do tecido, veio da madeira, reflexos, sombras de contato e iluminação global (Cycles). No demo.mp4: a referência ao lado do render no mesmo ângulo e depois um passeio de câmera do sofá até a mesa de jantar. Construa tudo do zero.
+
+Renderize primeiro no mesmo ângulo da foto. Depois mova a câmera um metro em direção à janela, sem tirar do lugar sofá, tapete e luminária.</pre><p><b>Segundo pedido, para ajustar:</b> Renderize primeiro no mesmo ângulo da foto. Depois mova a câmera um metro em direção à janela, sem tirar do lugar sofá, tapete e luminária.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d07">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Produto que se desmonta ao rolar a página"><img src="assets/q/07-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/07-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/07-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/07-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/07-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/07-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Pedido 7</p>
+<h3>Produto que se desmonta ao rolar a página</h3>
+<p class="bom">Role a página e o aparelho se abre peça por peça.</p>
+<p>Role de volta e ele se monta de novo. Montado, dá para jogar dois joguinhos na tela dele. No celular em pé, os detalhes da placa ficam pequenos.</p>
+<p class="analogia"><b>Onde usar:</b> Página de produto para uma marca de eletrônicos, com o aparelho dela. <b>Como conferir:</b> Role de volta: as peças encaixam? Meça os quadros por segundo no celular.</p>
+<ul class="chips"><li>19,8 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<div class="acoes"><a class="btn" href="../kit/../demos/07-console/">Jogar agora</a> <a class="btn ghost" href="../kit/../demos/07-console/video.mp4">Ver o vídeo</a></div>
+<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um site interativo 3D de um console portátil inventado, o &quot;INEMA POCKET&quot;, com fundo azul cobalto, visual de desenho técnico em linhas brancas translúcidas, circuitos delicados e tipografia retrô minimalista. Começa montado, de frente, com um joguinho espacial em pixel art rodando na tela. Ao rolar a página, o console gira para três quartos e se separa em carcaça, pilhas, placa, tela, cartucho e botões numa vista explodida horizontal, ligada por linhas finas; rolando de volta, remonta ao contrário sem emenda. Inclua paralaxe, moldura branca fina, escolha entre dois jogos jogáveis de verdade pelo teclado e botão de som. Construa do zero, com animação de 60 quadros por segundo.</pre><p><b>Segundo pedido, para ajustar:</b> Com o produto montado, as setas do teclado controlam o jogo. Quando a pessoa sair do jogo, devolva o controle para a página.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d08">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Voo por uma cidade antiga"><img src="assets/q/08-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/08-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/08-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/08-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/08-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/08-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Pedido 8</p>
+<h3>Voo por uma cidade antiga</h3>
+<p class="bom">A câmera desce das pirâmides, cruza o mercado e entra no templo.</p>
+<p>É um sobrevoo de 28 segundos com trilha própria. A cidade é inventada e mistura épocas: para uso em aula, peça a alguém da área para conferir.</p>
+<p class="analogia"><b>Onde usar:</b> Sobrevoo para canal de história, museu ou turismo. <b>Como conferir:</b> Peça a alguém da área para conferir os detalhes de época antes de narrar.</p>
+<ul class="chips"><li>24,0 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../kit/../demos/08-egito/video.mp4">Ver o vídeo</a></div>
+<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Use o Blender para recriar o Egito Antigo no auge e renderize um vídeo 3D cinematográfico de 25 a 30 segundos. Pirâmides com calcário liso, estátuas colossais de faraó, templos grandiosos, mercado cheio de gente e barcos de madeira a vela no Nilo. Materiais realistas, luz dourada do deserto, areia no vento, luz volumétrica e câmera que desce da vista aérea, passa pelo mercado e entra no interior misterioso do templo. Inclua uma trilha orquestral épica de inspiração egípcia. Me surpreenda.
+
+Faça antes uma prévia em baixa resolução do caminho do rio até o mercado. Segure a cena do mercado por quatro segundos antes de entrar no templo.</pre><p><b>Segundo pedido, para ajustar:</b> Faça antes uma prévia em baixa resolução do caminho do rio até o mercado. Segure a cena do mercado por quatro segundos antes de entrar no templo.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d09">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Explicação em pixel art"><img src="assets/q/09-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/09-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/09-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/09-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/09-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/09-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Pedido 9</p>
+<h3>Explicação em pixel art</h3>
+<p class="bom">Apertar dez vezes o botão do elevador adianta?</p>
+<p>O vídeo mostra o que acontece atrás do botão, com humor e um final inesperado. O funcionamento varia de um elevador para outro, e o vídeo diz isso.</p>
+<p class="analogia"><b>Onde usar:</b> Série de vídeos curtos sobre a ciência das coisas do dia a dia. <b>Como conferir:</b> Confira como o aparelho funciona de verdade antes de escrever a virada.</p>
+<ul class="chips"><li>17,5 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../kit/../demos/09-pixel/video.mp4">Ver o vídeo</a></div>
+<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um vídeo explicativo de 45 segundos, 16:9, em pixel art, sobre o que acontece quando você aperta várias vezes o botão de fechar a porta do elevador. Cenários detalhados de 16 bits, personagens expressivos, cortes que mostram o mecanismo por dentro, zooms dramáticos, luz de cinema e sombras ricas em pixel art. Comece com um gancho de curiosidade, use narração bem-humorada em ritmo rápido e termine com uma virada verdadeira e surpreendente. Só afirme o que você tem certeza; diga &quot;em muitos elevadores&quot; quando variar. Transições sem emenda e efeitos sonoros sincronizados. Me surpreenda.
+
+Congele por um instante no primeiro aperto do botão. Corte para o controlador e mostre com um rótulo o que mudou antes do segundo aperto.</pre><p><b>Segundo pedido, para ajustar:</b> Congele por um instante no primeiro aperto do botão. Corte para o controlador e mostre com um rótulo o que mudou antes do segundo aperto.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d10">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Casa para explorar andando"><img src="assets/q/10-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/10-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/10-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/10-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/10-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/10-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Pedido 10</p>
+<h3>Casa para explorar andando</h3>
+<p class="bom">Você anda até a casa, abre a porta e explora por dentro.</p>
+<p>É uma visita em terceira pessoa, com sala, cozinha e varanda para o mar. Em curva fechada o pé ainda desliza, e a mão pode não encostar na maçaneta.</p>
+<p class="analogia"><b>Onde usar:</b> Visita virtual para um anúncio de imóvel. <b>Como conferir:</b> Teste escada, portas e se a câmera atravessa parede.</p>
+<ul class="chips"><li>26,3 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<div class="acoes"><a class="btn" href="../kit/../demos/10-casa/">Entrar na casa</a> <a class="btn ghost" href="../kit/../demos/10-casa/video.mp4">Ver o vídeo</a></div>
+<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um jogo 3D em terceira pessoa que roda no navegador, com uma única casa à beira d&#x27;água como cenário inteiro. Casa de madeira turquesa gasta pelo tempo, elevada, com varanda, escada, palmeiras, carro antigo, moto e o mar em volta; lugar inventado no litoral brasileiro. Movimento de personagem convincente, câmera em terceira pessoa suave, interiores mobiliados que dá para explorar, portas que abrem e colisão correta. Texturas realistas, boa iluminação, reflexo na água, palmeiras ao vento e sol de fim de tarde. Dedique tudo a essa propriedade. No demo.mp4: andar até a casa, subir a escada, abrir a porta e passear por dentro. Me surpreenda.
+
+Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das paredes e teste o caminho inteiro, da entrada até a varanda.</pre><p><b>Segundo pedido, para ajustar:</b> Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das paredes e teste o caminho inteiro, da entrada até a varanda.</p></details>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>Jogo e site</th><th>Vídeo animado</th><th>Cena em 3D</th></tr></thead>
+<tbody>
+<tr><th>Pedidos</th><td>1, 5, 7 e 10</td><td>2, 3, 4 e 9</td><td>6 e 8</td></tr>
+<tr><th>O que você recebe</th><td>uma página que abre no navegador</td><td>um vídeo com som</td><td>um vídeo com a câmera andando</td></tr>
+<tr><th>Tempo nos testes</th><td>de 17 a 26 min</td><td>de 13 a 24 min</td><td>de 24 a 28 min</td></tr>
+<tr><th>O que conferir primeiro</th><td>controles e celular</td><td>fala, legenda e fatos</td><td>proporções e detalhes de época</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Questões importantes</p>
+<h2>Duas perguntas antes de começar</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>Posso entregar isso para um cliente?</h3>
+<p class="sub">Como protótipo, sim. Como produto final, só depois de revisar.</p>
+<div class="duas">
+<div class="bloco"><h3>O que já serve</h3><ul class="lista sim">
+<li><div><strong>Mostrar a ideia funcionando</strong><span>o cliente vê e mexe, em vez de imaginar.</span></div></li>
+<li><div><strong>Testar o gosto</strong><span>mude cor, ritmo ou história com um pedido curto.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>O que falta revisar</h3><ul class="lista">
+<li><div><strong>Fatos e épocas</strong><span>a IA pode errar. No Egito, ela misturou períodos.</span></div></li>
+<li><div><strong>Marcas e imagens</strong><span>use personagens seus e fotos que você tem permissão para usar.</span></div></li>
+</ul></div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> é a maquete do arquiteto. Ela convence, mas ninguém mora nela.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>Vai sair igual ao de vocês?</h3>
+<p class="sub">Não igual. O mesmo pedido pode dar um resultado diferente a cada vez.</p>
+<div class="duas">
+<div class="bloco"><h3>O que muda</h3><p>As cenas, as cores e as surpresas. No filme de lançamento, o Astra inventou arraias de luz que ninguém pediu.</p></div>
+<div class="bloco"><h3>O que ajuda a acertar</h3><p>Diga o formato, a duração e o que conferir. Os pedidos do kit já trazem isso.</p></div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> a mesma receita na mão de dois cozinheiros. O prato é o mesmo, o tempero muda.</p>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de instalar</p>
+<h2>O que você precisa ter, e o que o kit não promete</h2>
+<p class="sub">Só quer ver? Abra os resultados em <a href="#jeitos">Os 10 pedidos</a>. Não precisa instalar nada.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Você precisa de</h3>
+<ul class="lista sim">
+<li><div><strong>Codex com o GPT-6.3 Astra.</strong><span>É o programa da OpenAI. O modelo disponível e o limite de uso dependem do seu plano.</span></div></li>
+<li><div><strong>Blender, para os pedidos 2, 6 e 8.</strong><span>É um programa gratuito de 3D. Os outros sete não precisam dele.</span></div></li>
+<li><div><strong>Um computador com folga.</strong><span>As cenas em 3D pesam. Rodamos num Linux com placa de vídeo.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O kit não promete</h3>
+<ul class="lista">
+<li><div><strong>Resultado idêntico.</strong><span>Cada rodada é uma criação nova.</span></div></li>
+<li><div><strong>Produto pronto para vender.</strong><span>É um começo forte, que pede a sua revisão.</span></div></li>
+<li><div><strong>O mesmo tempo no seu computador.</strong><span>Os minutos são da nossa máquina.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">Na prática</p>
+<h2>Para começar, cole este pedido no Codex</h2>
+<ol class="tres">
+<li><p>Crie uma pasta vazia e abra o Codex nela, com o GPT-6.3 Astra.</p></li>
+<li><p>Cole o pedido abaixo. A IA ajuda você a escolher e a trocar o tema pelo seu.</p></li>
+<li><p>Diga sim ao texto final e deixe a IA trabalhar. Depois confira o resultado com o teste indicado.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>O texto é para a IA. Você não precisa entender, só copiar.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
+</div>
+<pre id="pedidoTxt">Leia o arquivo kit/PEDIDOS.md do repositório https://github.com/inematds/10-criative-astra63. Ele tem dez pedidos criativos: jogo, filme, desenho, site e cena em 3D.
+
+1. Pergunte o que eu quero criar e para quem. Espere a minha resposta.
+2. Sugira qual dos dez pedidos combina mais e por quê, em linguagem simples.
+3. Reescreva esse pedido com o meu tema, sem marcas nem personagens de outras pessoas. Mostre o texto e espere o meu sim.
+4. Com o meu sim, construa tudo numa pasta nova. Não mexa em nenhum outro arquivo meu. Se faltar um programa, explique qual e peça permissão antes de instalar.
+5. Antes de dizer que terminou, abra o resultado, olhe e corrija tela vazia, texto cortado e controle que não responde.
+6. No fim, diga como eu abro o resultado, o que ficou fraco e qual ajuste pedir primeiro.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Quer só ver, sem instalar?</h3><p class="mut">Abra a <a href="../kit/../demos/01-corrida/">corrida</a>, o <a href="../kit/../demos/07-console/">console</a> ou a <a href="../kit/../demos/10-casa/">casa</a> no navegador. No computador funciona melhor.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: os pedidos são textos. O repositório é <a href="https://github.com/inematds/10-criative-astra63" target="_blank" rel="noopener">github.com/inematds/10-criative-astra63</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/10-criative-astra63/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/10-criative-astra63/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+</div>
+</div></div></section>
+
+<!-- VIDEO: explicavideo 10-criative-astra63 -->
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>O que aconteceu quando rodamos os dez</h2>
+<div class="numeros">
+<div class="numero"><b>10 de 10</b><span>pedidos entregaram vídeo na primeira rodada. Conferimos amostras de quadros de todos.</span></div>
+<div class="numero"><b>13 a 28 min</b><span>foi o tempo de cada um. Somados, deram 3 horas e 31 minutos.</span></div>
+<div class="numero"><b>36% → 45%</b><span>foi quanto andou o limite semanal da nossa conta do Codex durante os testes.</span></div>
+<div class="numero"><b>4 de 4</b><span>projetos interativos abriram no navegador, sem erro, a partir de uma cópia nova do kit.</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">Rodada de 13/12/2026, com o GPT-6.3 Astra no Codex; teste dos interativos em 14/12/2026. Tempos em <a href="https://github.com/inematds/10-criative-astra63/blob/main/medidas.json" target="_blank" rel="noopener">medidas.json</a>. Os pontos fracos de cada um estão no arquivo NOTAS.md da pasta dele.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Perguntas</p>
+<h2>Perguntas antes de começar</h2>
+<div class="faq">
+<details><summary>Preciso programar?</summary><p>Não. Você escreve o que quer e confere o resultado. A IA escreve o código.</p></details>
+<details><summary>Custa alguma coisa?</summary><p>O kit é grátis. O Codex usa a sua conta da OpenAI, e o limite depende do seu plano.</p></details>
+<details><summary>Posso usar outra IA?</summary><p>Pode tentar: os pedidos são textos. Só testamos com o GPT-6.3 Astra, então não sabemos como as outras se saem.</p></details>
+<details><summary>Funciona no celular?</summary><p>Os vídeos, sim. Os jogos foram feitos para teclado e tela larga; no celular, espere menos conforto.</p></details>
+<details><summary>Por que não aparecem marcas conhecidas?</summary><p>Porque o resultado precisa ser seu. Os pedidos mandam criar carros, aparelhos e personagens originais.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Qual ideia sua está parada porque você não sabe programar?</h2>
+<p>Os dez pedidos são grátis no inema.club, direto na internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Rodapé">
+    <span>10 Criative Astra · kit do INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/10-criative-astra63" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema escuro", "copiado": "Copiado", "avisoCopiado": "Pedido copiado.", "selecione": "Selecione o texto e copie", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='10-criative-astra63-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

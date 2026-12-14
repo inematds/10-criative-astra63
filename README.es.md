@@ -1,0 +1,48 @@
+# 10 Criative Astra 6.3 · Un texto se convierte en juego, película o sitio web
+
+[![Un texto se convierte en un mundo: diez resultados de GPT-6.3 Astra](guia/assets/banner-es.jpg)](https://inematds.github.io/10-criative-astra63/guia/es/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## Qué es
+
+Diez pedidos listos para que GPT-6.3 Astra, la IA de OpenAI, cree un juego, una película, un dibujo, un sitio web o una escena en 3D. Sirve para quien tiene la idea y no sabe programar ni animar. Ejecutamos los diez y guardamos el resultado de cada uno: todos tienen video, y cuatro se abren en el navegador. Cada pedido viene con una idea de uso con clientes, una prueba para verificar y un segundo pedido de ajuste. Para usarlo, necesitas Codex con GPT-6.3 Astra; tres de los pedidos también usan Blender, que es gratuito.
+
+## 📖 Guía de uso
+
+Guía completa: **https://inematds.github.io/10-criative-astra63/guia/es/**
+
+Abrir en el navegador: [carrera](https://inematds.github.io/10-criative-astra63/demos/01-corrida/) · [sitio web](https://inematds.github.io/10-criative-astra63/demos/05-site/) · [consola](https://inematds.github.io/10-criative-astra63/demos/07-console/) · [casa](https://inematds.github.io/10-criative-astra63/demos/10-casa/)
+
+<!-- VIDEO: 10-criative-astra63 -->
+
+## Empieza por aquí
+
+Abre [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copia un pedido y pégalo en Codex, en una carpeta vacía. Cambia el tema por el tuyo.
+
+## El proceso, de principio a fin
+
+| # | Paso | Comando | Quién lo hace |
+|---|---|---|---|
+| 1 | Elegir el pedido y cambiar el tema | abrir `kit/PEDIDOS.md` | 🧠 tú |
+| 2 | Ejecutar un pedido | `ferramentas/roda.sh 01-corrida xhigh` | 🤖 Codex |
+| 3 | Ejecutar los que faltan, de dos en dos, con parada al 85% de la cuota | `ferramentas/lote.sh` | ⚙️ script |
+| 4 | Mirar los cuadros del video y leer `NOTAS.md` | abrir `demos/<pedido>/` | 🧠 tú |
+| 5 | Pedir el ajuste | segundo pedido, en `kit/PEDIDOS.md` | 🧠 tú · 🤖 Codex |
+| 6 | Sumar los tiempos | `python3 ferramentas/resumo.py` | ⚙️ script |
+
+Los scripts y `ferramentas/regras.txt` usan rutas y programas de la máquina de INEMA (voz local, cola de la tarjeta gráfica). En otra computadora, ajústalos o pega solo el pedido.
+
+## Qué hay en la carpeta
+
+| Carpeta | Qué contiene |
+|---|---|
+| `kit/PEDIDOS.md` | los diez pedidos con uso, prueba y ajuste |
+| `prompts/` | un archivo por pedido y la ficha |
+| `demos/` | código, portada, video y notas de cada resultado |
+| `medidas.json` | tiempo y nivel de razonamiento de cada ejecución |
+| `PLAYBOOK.md` | cómo repetir la ejecución desde cero |
+
+Para jugar en tu computadora: `python3 -m http.server 8000` en la raíz y abre `http://localhost:8000/demos/01-corrida/`.
+
+Proyectos y cursos gratuitos: https://inema.club
