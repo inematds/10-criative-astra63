@@ -8,7 +8,7 @@ h1{font-size:104px;line-height:1;font-weight:800;letter-spacing:-.03em}h1 b{colo
 .f{position:absolute;left:0;right:0;bottom:0;height:64px;background:#FACC15;color:#0c0c10;font-weight:800;font-size:32px;display:flex;align-items:center;justify-content:center;letter-spacing:.06em}`;
 const T={'':['Um texto vira <b>um mundo.</b>','GPT-6.3 Astra: jogo, filme e site feitos a partir de um texto',['Corrida','Massinha','Filme','Comédia','Site','Sala 3D','Console','Egito','Pixel art','Casa 3D'],'Do texto ao <b>resultado</b>',['1 · Você copia o pedido','2 · O Astra constrói','3 · Você confere e ajusta']],
 '-en':['One text becomes <b>a world.</b>','GPT-6.3 Astra: a game, a film and a site made from text',['Race','Clay','Film','Comedy','Website','3D room','Console','Egypt','Pixel art','3D house'],'From text to <b>result</b>',['1 · You copy the prompt','2 · Astra builds it','3 · You check and adjust']],
-'-es':['Un texto se vuelve <b>un mundo.</b>','GPT-6.3 Astra: juego, película y sitio hechos desde un texto',['Carrera','Plastilina','Película','Comedia','Sitio','Sala 3D','Consola','Egipto','Pixel art','Casa 3D'],'Del texto al <b>resultado</b>',['1 · Copias el pedido','2 · Astra lo construye','3 · Revisas y ajustas']]};
+'-es':['Un texto se vuelve <b>un mundo.</b>','GPT-6.3 Astra: juego, película y sitio hechos desde un texto',['Carrera','Plastilina','Película','Comedia','Sitio','Sala 3D','Consola','Egipto','Pixel art','Casa 3D'],'Del texto al <b>resultado</b>',['1 · Copias la instrucción','2 · Astra lo construye','3 · Revisas y ajustas']]};
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1600,height:900}});
 const tira=s=>s.replace(/</g,'&lt;');
 for(const [k,t] of Object.entries(T)){

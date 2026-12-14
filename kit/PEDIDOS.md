@@ -101,7 +101,7 @@ Regras:
 ```text
 Use como referência a imagem da página que eu anexei. Recrie essa página em código, batendo layout, tipografia, espaçamento, cores e detalhes o mais perto possível da referência, com a cena principal feita em 3D de verdade e animada. Menu, campos e botões funcionam, há efeitos ao passar o mouse e o layout se adapta ao celular. Se algo do pedido não bater com a imagem, siga a imagem e anote.
 
-Em 390 pixels de largura, ponha o formulário de coleta acima da cena e deixe os dois campos de endereço visíveis, sem rolagem lateral.
+Em 390 pixels de largura, ponha o formulário principal, se houver, acima da cena e deixe os campos visíveis, sem rolagem lateral.
 
 Regras:
 - Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
@@ -123,7 +123,7 @@ Regras:
 ```text
 Use como referência a foto do ambiente que eu anexei. Recrie esse ambiente no Blender como cena 3D hiper-realista, batendo disposição, móveis, cores, proporções, decoração e ângulo de câmera. Materiais fisicamente corretos, trama do tecido, veio da madeira, reflexos, sombras de contato e iluminação global (Cycles). Entregue um vídeo com a foto ao lado do render no mesmo ângulo e depois um passeio de câmera pelo ambiente. Construa tudo do zero.
 
-Renderize primeiro no mesmo ângulo da foto. Depois mova a câmera um metro em direção à janela, sem tirar os móveis do lugar.
+Renderize primeiro no mesmo ângulo da foto. Depois mova a câmera um metro para dentro do ambiente, sem tirar os móveis do lugar.
 
 Regras:
 - Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
