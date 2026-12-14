@@ -6,7 +6,7 @@
 
 ## Qué es
 
-Diez pedidos listos para que GPT-6.3 Astra, la IA de OpenAI, cree un juego, una película, un dibujo, un sitio web o una escena en 3D. Sirve para quien tiene la idea y no sabe programar ni animar. Ejecutamos los diez y guardamos el resultado de cada uno: todos tienen video, y cuatro se abren en el navegador. Cada pedido viene con una idea de uso con clientes, una prueba para verificar y un segundo pedido de ajuste. Para usarlo, necesitas Codex con GPT-6.3 Astra; tres de los pedidos también usan Blender, que es gratuito.
+Diez pedidos listos para que GPT-6.3 Astra, la IA de OpenAI, cree un juego, una película, un dibujo, un sitio web o una escena en 3D. Sirve para quien tiene la idea y no sabe programar ni animar. Ejecutamos los diez y guardamos el resultado de cada uno: todos tienen video, y cuatro se abren en el navegador. Cada pedido incluye una idea de uso con un cliente, una prueba para comprobarlo y un segundo pedido de ajuste. Para usarlos, necesitas Codex con GPT-6.3 Astra; tres de los pedidos usan también Blender, que es gratuito.
 
 ## 📖 Guía de uso
 
@@ -18,7 +18,7 @@ Abrir en el navegador: [carrera](https://inematds.github.io/10-criative-astra63/
 
 ## Empieza por aquí
 
-Abre [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copia un pedido y pégalo en Codex, en una carpeta vacía. Cambia el tema por el tuyo.
+Abre [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copia un pedido y pégalo en Codex, en una carpeta vacía. Cambia el tema por el tuyo. Los textos exactos de nuestra prueba están en `prompts/` y se ejecutaron junto con `ferramentas/regras.txt`; los del kit se adaptaron para tu imagen y tu nombre.
 
 ## El proceso, de principio a fin
 
@@ -27,9 +27,10 @@ Abre [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copia un pedido y pégalo en Codex, en 
 | 1 | Elegir el pedido y cambiar el tema | abrir `kit/PEDIDOS.md` | 🧠 tú |
 | 2 | Ejecutar un pedido | `ferramentas/roda.sh 01-corrida xhigh` | 🤖 Codex |
 | 3 | Ejecutar los que faltan, de dos en dos, con parada al 85% de la cuota | `ferramentas/lote.sh` | ⚙️ script |
-| 4 | Mirar los cuadros del video y leer `NOTAS.md` | abrir `demos/<pedido>/` | 🧠 tú |
+| 4 | Mirar los fotogramas del video y leer `NOTAS.md` | abrir `demos/<pedido>/` | 🧠 tú |
 | 5 | Pedir el ajuste | segundo pedido, en `kit/PEDIDOS.md` | 🧠 tú · 🤖 Codex |
 | 6 | Sumar los tiempos | `python3 ferramentas/resumo.py` | ⚙️ script |
+| 7 | Generar los pedidos para copiar | `python3 ferramentas/kit.py` | ⚙️ script |
 
 Los scripts y `ferramentas/regras.txt` usan rutas y programas de la máquina de INEMA (voz local, cola de la tarjeta gráfica). En otra computadora, ajústalos o pega solo el pedido.
 
@@ -37,11 +38,11 @@ Los scripts y `ferramentas/regras.txt` usan rutas y programas de la máquina de 
 
 | Carpeta | Qué contiene |
 |---|---|
-| `kit/PEDIDOS.md` | los diez pedidos con uso, prueba y ajuste |
-| `prompts/` | un archivo por pedido y la ficha |
+| `kit/` | los diez pedidos para copiar, con uso, prueba y ajuste |
+| `prompts/` | los textos exactos de nuestra prueba y la ficha |
 | `demos/` | código, portada, video y notas de cada resultado |
 | `medidas.json` | tiempo y nivel de razonamiento de cada ejecución |
-| `PLAYBOOK.md` | cómo repetir la ejecución desde cero |
+| `PLAYBOOK.md` | cómo repetir toda la ronda desde cero |
 
 Para jugar en tu computadora: `python3 -m http.server 8000` en la raíz y abre `http://localhost:8000/demos/01-corrida/`.
 

@@ -1,0 +1,9 @@
+Use como referência a imagem da página que eu anexei. Recrie essa página em código, batendo layout, tipografia, espaçamento, cores e detalhes o mais perto possível da referência, com a cena principal feita em 3D de verdade e animada. Menu, campos e botões funcionam, há efeitos ao passar o mouse e o layout se adapta ao celular. Se algo do pedido não bater com a imagem, siga a imagem e anote.
+
+Em 390 pixels de largura, ponha o formulário de coleta acima da cena e deixe os dois campos de endereço visíveis, sem rolagem lateral.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.

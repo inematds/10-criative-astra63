@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 Criative Astra 6.3: text becomes a game, film or site</title>
+<meta name="description" content="You have the idea but can't code or animate. Copy one of these ten prompts, paste it into GPT-6.3 Astra and get a game, film or site. Free at INEMA.">
+<meta property="og:title" content="Text becomes a game, film or site in GPT-6.3 Astra">
+<meta property="og:description" content="Ten tested prompts, with results you can watch and play. Free at inema.club.">
+<meta property="og:image" content="https://inematds.github.io/10-criative-astra63/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/10-criative-astra63/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/10-criative-astra63/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/10-criative-astra63/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+.scan .tela{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000 center/cover}
+.scan .tela img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scan .tela img[data-at]{opacity:0;transition:opacity .35s}.scan .tela img[data-at].on{opacity:1}.scan .tela img[data-at="0"]{opacity:1}
+.cop.feito::after{content:' ✓'}.acoes{display:flex;flex-wrap:wrap;gap:10px}.publicos{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.ver{border:1px solid var(--line);border-radius:12px;padding:10px 14px}.ver summary{cursor:pointer;font-weight:600;min-height:32px;display:flex;align-items:center}
+.ver pre{white-space:pre-wrap;overflow-wrap:anywhere;font:400 .86rem/1.6 ui-monospace,Menlo,Consolas,monospace;margin:10px 0}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🎨 10 Criative Astra</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">10 prompts</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
+  <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">10 Criative</span> <span class="esp">ready-made prompts for GPT-6.3 Astra</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">You describe the idea.</span> <span class="l">Astra builds it.</span> <span class="l">Get a game, film or site.</span></span>
+</h1>
+<p class="lead">You have the idea, but you don't know how to code or animate. Here are ten ready-made prompts for GPT-6.3 Astra, OpenAI's AI. We tested all ten: every one became something you can see, and four open in your browser. Copy one, swap in your own topic and get started.</p>
+</div>
+<figure class="f2"><img alt="Ten real frames from the results: race, clay animation, film, comedy, website, living room, console, Egypt, pixel art and house" height="900" src="../assets/banner-en.jpg" width="1600"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copy the prompt and start</a>
+<a class="btn ghost" href="../../kit/../demos/01-corrida/">Play the racing game now</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>The kit is free. You use your own Codex account.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No coding needed: the prompt is plain text in Portuguese.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>We tested on December 13, 2026: ten results, each in a single run.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Turquoise beachfront house in 3D, created from a prompt" height="720" src="../assets/hero.jpg" width="1280"/></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">In one sentence</p>
+<p class="frase"><strong>You want to turn an idea into something you can show, without hiring a team.</strong> This free kit gives you three things:</p>
+<ul class="tres-j">
+<li>all ten full prompts, in Portuguese, ready to copy;</li>
+<li>the result of each one, with video, and four you can use in your browser;</li>
+<li>a second prompt to fine-tune each one, plus an idea for using it with a client.</li>
+</ul>
+<p class="mut">The prompts run in Codex, OpenAI's program where the AI creates files on your computer.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Who it is for</p>
+<h2>It’s for you if…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Scene from the pizza cartoon" class="quem-img" height="507" loading="lazy" src="../assets/quem-criador.jpg" width="760"/>
+<h3>You make videos</h3>
+<p>You want an intro, a cartoon, or an animation no one else has, with no stock images.</p>
+<p class="usa">Uses: film, comedy, and pixel art</p></article>
+<article class="pub"><img alt="Delivery service page created by Astra" class="quem-img" height="507" loading="lazy" src="../assets/quem-negocio.jpg" width="760"/>
+<h3>You sell or serve customers</h3>
+<p>You want to walk into the meeting with something working on screen, not a slide.</p>
+<p class="usa">Uses: website, console, room, and house</p></article>
+<article class="pub"><img alt="Clay fish and coral" class="quem-img" height="507" loading="lazy" src="../assets/quem-professor.jpg" width="760"/>
+<h3>You teach</h3>
+<p>You want a short lesson your class will watch to the end.</p>
+<p class="usa">Uses: clay, Egypt, and pixel art</p></article>
+<article class="pub"><img alt="Handheld console in a technical drawing" class="quem-img" height="507" loading="lazy" src="../assets/quem-curioso.jpg" width="760"/>
+<h3>You want to see what AI can do</h3>
+<p>You want a first project that impresses from day one.</p>
+<p class="usa">Uses: racing and console</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Three steps: you copy the prompt, Astra builds it, you check and adjust" height="900" loading="lazy" src="../assets/banner-grade-en.jpg" width="1600"/></figure>
+<hr class="risco"/>
+<p class="kicker">How it works</p>
+<h2>From text to result in 3 steps</h2>
+<p class="sub">In our tests, each result took 13 to 28 minutes.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>You pick and paste</h3></header>
+<div class="quem"><span class="tag">You</span><p>Copy one of the ten prompts, swap in your own topic, and paste it into Codex, in an empty folder.</p></div>
+<p class="porque"><span>Why</span> An empty folder keeps the AI from mixing the project with your files.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>Astra builds and tests</h3></header>
+<div class="quem"><span class="tag ia">The AI</span><p>It writes the code, draws, puts together the sound, and looks at its own work before handing it over.</p></div>
+<p class="porque"><span>Why</span> Each prompt ends by telling the AI to open the result and look at it. Without that, the AI may say it's done when the screen is blank.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>You check and ask for a fix</h3></header>
+<div class="quem"><span class="tag">You</span><p>Open the result, run the test described in the prompt, and paste the second prompt if something isn't quite right.</p></div>
+<p class="porque"><span>Why</span> One change at a time shows you what got better.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">The 10 prompts</p>
+<h2>See the result, play, and copy</h2>
+<p class="sub">All images are real frames from what Astra delivered. Names, brands, and characters are made up. The prompts have technical words, like "parallax": those are for the AI.</p>
+<div class="jeitos-l">
+<article class="jeito-l" id="d01">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Frames from the result</span><button type="button" data-btn>Pause</button></div><div class="tela" style="background-image:url(assets/q/01-0.jpg)" role="img" aria-label="Six moments from the result: A race that turns 2D mid-lap"><img src="../assets/q/01-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="../assets/q/01-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="../assets/q/01-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="../assets/q/01-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="../assets/q/01-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="../assets/q/01-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Prompt 1</p>
+<h3>A race that turns 2D mid-lap</h3>
+<p class="bom">You race in 3D and, without letting go of the wheel, the track turns into a 2D game seen from above.</p>
+<p>The game has drifting, turbo, items, and a minimap. The steering helps you follow the track, and the game was tested with a keyboard. The touch buttons are experimental.</p>
+<p class="analogia"><b>Where to use it:</b> A one-lap game for a motorsport event or sponsor. <b>How to check:</b> Hold a steering key while the camera switches: the car has to stay on the track.</p>
+<ul class="chips"><li>23.5 min to finish</li><li>reasoning level: Extra High</li></ul>
+<div class="acoes"><a class="btn" href="../../kit/../demos/01-corrida/">Play now</a> <a class="btn ghost" href="../../kit/../demos/01-corrida/video.mp4">Watch the video</a></div>
+<details class="ver"><summary>See and copy the full prompt</summary><pre>Create a 3D open-wheel racing game (formula style, with a made-up team and cars) that runs in the browser. Rich, realistic scenery, drifting that charges a turbo, power-up items on the track, moving obstacles, and varied sections. During one part of the lap, the camera rises and the game turns into a classic top-down 2D race, with no cut and without taking control away from the player; then it goes back to 3D. Show lap, time, speed, item, and minimap. Build everything from scratch.
+
+Keep speed and direction continuous when the camera switches. Keep the lap counter visible in both views, so it's clear that it's the same race.
+
+Rules:
+- Work only in this folder. Use only original names, brands, and characters, or my own.
+- If a program is missing, explain which one and ask for permission before installing it.
+- Before saying you're done, open the result and look at it. If it's a video, extract some frames and check them one by one. Fix any blank screen, cut-off text, and unresponsive control.
+- At the end, tell me how to open the result and what came out weak.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copy this prompt</button></p><p><b>Second prompt, to fine-tune:</b> Make the first lap easier for people who have never played: slower rivals, an arrow before each turn, and a key guide at the start. Then test the whole lap.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d02">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Frames from the result</span><button type="button" data-btn>Pause</button></div><div class="tela" style="background-image:url(assets/q/02-0.jpg)" role="img" aria-label="Six moments from the result: A science lesson in clay"><img src="../assets/q/02-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="../assets/q/02-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="../assets/q/02-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="../assets/q/02-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="../assets/q/02-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="../assets/q/02-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Prompt 2</p>
+<h3>A science lesson in clay</h3>
+<p class="bom">A fish asks a question, and the coral reef answers.</p>
+<p>It's a 45-second lesson with clay characters made in Blender, a free 3D program, and narration in Portuguese. Some movements repeat, and the mouth doesn't match every sound.</p>
+<p class="analogia"><b>Where to use it:</b> A short lesson for an aquarium, school, or museum. <b>How to check:</b> Show it to a child and ask what the fish found out.</p>
+<ul class="chips"><li>24.1 min to finish</li><li>reasoning level: Extra High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../../kit/../demos/02-massinha/video.mp4">Watch the video</a></div>
+<details class="ver"><summary>See and copy the full prompt</summary><pre>Create a 45-second explainer video, 16:9, in claymation, about the secret life of coral reefs, following a curious little fish on an adventure. Hand-modeled creatures, colorful corals, clay texture with fingerprints, stop-motion movement (animated at 12 frames per second), cinematic underwater light, soft shadows, floating particles, fun narration, and magical transitions that make the science easy to understand. The science has to be right. Use Blender. Build everything from scratch.
+
+Have the fish pop a question in the first three seconds and show the answer on screen before the narrator explains it.
+
+Rules:
+- Work only in this folder. Use only original names, brands, and characters, or my own.
+- If a program is missing, explain which one and ask for permission before installing it.
+- Before saying you're done, open the result and look at it. If it's a video, extract some frames and check them one by one. Fix any blank screen, cut-off text, and unresponsive control.
+- At the end, tell me how to open the result and what came out weak.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copy this prompt</button></p><p><b>Second prompt, to fine-tune:</b> Vary the blinking and fin flapping so the movement doesn't repeat. Make the voice a little slower and check that the captions keep up with the speech.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d03">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Frames from the result</span><button type="button" data-btn>Pause</button></div><div class="tela" style="background-image:url(assets/q/03-0.jpg)" role="img" aria-label="Six moments from the result: Launch film"><img src="../assets/q/03-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="../assets/q/03-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="../assets/q/03-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="../assets/q/03-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="../assets/q/03-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="../assets/q/03-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Prompt 3</p>
+<h3>Launch film</h3>
+<p class="bom">A typed sentence turns into an ocean, manta rays made of light, and a galaxy.</p>
+<p>The prompt gave total freedom. The rays were Astra's idea: nobody asked for them. It's a template for a launch video with your product's name at the end.</p>
+<p class="analogia"><b>Where to use it:</b> A launch teaser: swap the title for the name of your client's product. <b>How to check:</b> Watch it on a phone: is there time to read the name at the end?</p>
+<ul class="chips"><li>18.2 min to finish</li><li>reasoning level: Extra High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../../kit/../demos/03-lancamento/video.mp4">Watch the video</a></div>
+<details class="ver"><summary>See and copy the full prompt</summary><pre>Create a 30-to-40-second showcase film about the idea &quot;one sentence becomes a universe,&quot; with whatever tools you prefer. Very fluid movement, striking images, seamless-looking transitions, and a story that takes the viewer from a single typed prompt to an entire universe. Use big lettering, 3D elements, creative camera work, and visual surprises. End with the title &quot;[YOUR PRODUCT NAME]&quot;. You have total freedom. Surprise me.
+
+Rules:
+- Work only in this folder. Use only original names, brands, and characters, or my own.
+- If a program is missing, explain which one and ask for permission before installing it.
+- Before saying you're done, open the result and look at it. If it's a video, extract some frames and check them one by one. Fix any blank screen, cut-off text, and unresponsive control.
+- At the end, tell me how to open the result and what came out weak.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copy this prompt</button></p><p><b>Second prompt, to fine-tune:</b> Make a 15-second version for the product page. The last movement in the scene should turn into the logo, and the name stays still for two seconds.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d04">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Frames from the result</span><button type="button" data-btn>Pause</button></div><div class="tela" style="background-image:url(assets/q/04-0.jpg)" role="img" aria-label="Six moments from the result: A cartoon with a joke"><img src="../assets/q/04-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="../assets/q/04-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="../assets/q/04-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="../assets/q/04-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="../assets/q/04-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="../assets/q/04-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Prompt 4</p>
+<h3>A cartoon with a joke</h3>
+<p class="bom">Two rivals try to prove whose AI is better by ordering a pizza.</p>
+<p>Script, drawings, voices, and joke all came from the same prompt. The voices are synthetic, and the short lines sound a bit robotic.</p>
+<p class="analogia"><b>Where to use it:</b> A short ad for a delivery service, with two characters of your own and a ridiculous challenge. <b>How to check:</b> Does each reaction come after the line that causes it?</p>
+<ul class="chips"><li>13.0 min to finish</li><li>reasoning level: High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../../kit/../demos/04-comedia/video.mp4">Watch the video</a></div>
+<details class="ver"><summary>See and copy the full prompt</summary><pre>Create a 45-second 2D cartoon, 16:9, with two rival AI founders (original characters, Vico and Bia) in a chaotic sci-fi comedy. Vico tries to prove that his AI is better than Bia's with more and more absurd experiments to solve a simple task: ordering a pizza. Sharp dialogue in Portuguese, exaggerated faces, fluid character animation, clever visual metaphors, on-screen captions. A complete story, with seamless transitions and a funny ending nobody expects. Surprise me.
+
+Allow half a second of silence for the loser to react and keep both characters in the frame when the pizza arrives.
+
+Rules:
+- Work only in this folder. Use only original names, brands, and characters, or my own.
+- If a program is missing, explain which one and ask for permission before installing it.
+- Before saying you're done, open the result and look at it. If it's a video, extract some frames and check them one by one. Fix any blank screen, cut-off text, and unresponsive control.
+- At the end, tell me how to open the result and what came out weak.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copy this prompt</button></p><p><b>Second prompt, to fine-tune:</b> Create one more facial expression for each character and replace a spoken joke with a purely visual one. Keep the same length.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d05">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Frames from the result</span><button type="button" data-btn>Pause</button></div><div class="tela" style="background-image:url(assets/q/05-0.jpg)" role="img" aria-label="Six moments from the result: A website from an image"><img src="../assets/q/05-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="../assets/q/05-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="../assets/q/05-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="../assets/q/05-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="../assets/q/05-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="../assets/q/05-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Prompt 5</p>
+<h3>A website from an image</h3>
+<p class="bom">You attach an image of a page, and it becomes a website that opens in the browser.</p>
+<p>In our test, the AI itself created the reference image: a made-up delivery service. The van leaves the warehouse, and the fields accept addresses. Price and tracking are just examples: it's a prototype, not a finished store.</p>
+<p class="analogia"><b>Where to use it:</b> A home page prototype for a shipping company or store. <b>How to check:</b> Compare the scene, title, and form with the image, on a computer and on a phone.</p>
+<ul class="chips"><li>16.8 min to finish</li><li>reasoning level: High</li></ul>
+<div class="acoes"><a class="btn" href="../../kit/../demos/05-site/">Open the website</a> <a class="btn ghost" href="../../kit/../demos/05-site/video.mp4">Watch the video</a></div>
+<details class="ver"><summary>See and copy the full prompt</summary><pre>Use the page image I attached as a reference. Recreate this page in code, matching layout, typography, spacing, colors, and details as closely as possible to the reference, with the main scene in real, animated 3D. Menu, fields, and buttons work, there are hover effects, and the layout adapts to phones. If anything in the prompt doesn't match the image, follow the image and make a note of it.
+
+At 390 pixels wide, put the pickup form above the scene and keep both address fields visible, with no sideways scrolling.
+
+Rules:
+- Work only in this folder. Use only original names, brands, and characters, or my own.
+- If a program is missing, explain which one and ask for permission before installing it.
+- Before saying you're done, open the result and look at it. If it's a video, extract some frames and check them one by one. Fix any blank screen, cut-off text, and unresponsive control.
+- At the end, tell me how to open the result and what came out weak.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copy this prompt</button></p><p><b>Second prompt, to fine-tune:</b> Replace the text, color, and address with my company's. Make it clear on screen what is still just an example, like price and tracking.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d06">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Frames from the result</span><button type="button" data-btn>Pause</button></div><div class="tela" style="background-image:url(assets/q/06-0.jpg)" role="img" aria-label="Six moments from the result: A 3D room from a photo"><img src="../assets/q/06-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="../assets/q/06-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="../assets/q/06-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="../assets/q/06-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="../assets/q/06-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="../assets/q/06-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Prompt 6</p>
+<h3>A 3D room from a photo</h3>
+<p class="bom">You attach a photo of a room and get a 3D version that the camera moves through.</p>
+<p>In our test, the AI itself created the photo; we haven't tested it with a photo of a real home yet. First it nails the angle, then it moves toward the table. The fabric and wood come out smoother than in the photo, and a single photo doesn't reveal every measurement.</p>
+<p class="analogia"><b>Where to use it:</b> A project preview for an architect or interior designer. <b>How to check:</b> Get the photo's angle right first; only then move the camera.</p>
+<ul class="chips"><li>27.7 min to finish</li><li>reasoning level: Extra High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../../kit/../demos/06-sala/video.mp4">Watch the video</a></div>
+<details class="ver"><summary>See and copy the full prompt</summary><pre>Use the room photo I attached as a reference. Recreate this room in Blender as a hyper-realistic 3D scene, matching layout, furniture, colors, proportions, decor, and camera angle. Physically accurate materials, fabric weave, wood grain, reflections, contact shadows, and global illumination (Cycles). Deliver a video with the photo next to the render from the same angle and then a camera tour of the room. Build everything from scratch.
+
+Render first from the same angle as the photo. Then move the camera three feet toward the window, without moving the furniture.
+
+Rules:
+- Work only in this folder. Use only original names, brands, and characters, or my own.
+- If a program is missing, explain which one and ask for permission before installing it.
+- Before saying you're done, open the result and look at it. If it's a video, extract some frames and check them one by one. Fix any blank screen, cut-off text, and unresponsive control.
+- At the end, tell me how to open the result and what came out weak.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copy this prompt</button></p><p><b>Second prompt, to fine-tune:</b> Compare the render with the photo and fix the three most visible differences in size or color. Then give the fabric more folds and the wood grain more variation.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d07">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Frames from the result</span><button type="button" data-btn>Pause</button></div><div class="tela" style="background-image:url(assets/q/07-0.jpg)" role="img" aria-label="Six moments from the result: A product that comes apart as you scroll"><img src="../assets/q/07-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="../assets/q/07-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="../assets/q/07-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="../assets/q/07-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="../assets/q/07-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="../assets/q/07-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Prompt 7</p>
+<h3>A product that comes apart as you scroll</h3>
+<p class="bom">Scroll the page and the device opens up piece by piece.</p>
+<p>Scroll back and it puts itself together again. Once assembled, you can play two little games on its screen. On a phone held upright, the circuit board details look small.</p>
+<p class="analogia"><b>Where to use it:</b> A product page for an electronics brand, featuring its own device. <b>How to check:</b> Scroll back: do the pieces fit together? On a phone, see if the motion stutters.</p>
+<ul class="chips"><li>19.8 min to finish</li><li>reasoning level: Extra High</li></ul>
+<div class="acoes"><a class="btn" href="../../kit/../demos/07-console/">Play now</a> <a class="btn ghost" href="../../kit/../demos/07-console/video.mp4">Watch the video</a></div>
+<details class="ver"><summary>See and copy the full prompt</summary><pre>Create an interactive 3D website for a made-up handheld console, the &quot;[YOUR DEVICE NAME]&quot;, with a cobalt blue background, a technical-drawing look in translucent white lines, delicate circuits, and minimalist retro typography. It starts assembled, facing front, with a little pixel art space game running on the screen. As you scroll the page, the console turns to a three-quarter view and separates into shell, batteries, board, screen, cartridge, and buttons in a horizontal exploded view, connected by thin lines; scrolling back, it reassembles in reverse, seamlessly. Include parallax, a thin white frame, a choice between two games that can really be played with the keyboard, and a sound button. Build it from scratch, with animation at 60 frames per second.
+
+Rules:
+- Work only in this folder. Use only original names, brands, and characters, or my own.
+- If a program is missing, explain which one and ask for permission before installing it.
+- Before saying you're done, open the result and look at it. If it's a video, extract some frames and check them one by one. Fix any blank screen, cut-off text, and unresponsive control.
+- At the end, tell me how to open the result and what came out weak.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copy this prompt</button></p><p><b>Second prompt, to fine-tune:</b> With the product assembled, the keyboard arrow keys control the game. When the person leaves the game, give control back to the page.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d08">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Frames from the result</span><button type="button" data-btn>Pause</button></div><div class="tela" style="background-image:url(assets/q/08-0.jpg)" role="img" aria-label="Six moments from the result: A flight over an ancient city"><img src="../assets/q/08-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="../assets/q/08-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="../assets/q/08-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="../assets/q/08-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="../assets/q/08-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="../assets/q/08-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Prompt 8</p>
+<h3>A flight over an ancient city</h3>
+<p class="bom">The camera swoops down from the pyramids, crosses the market, and enters the temple.</p>
+<p>It's a 28-second flyover with its own soundtrack. The city is made up and mixes time periods: before using it in class, ask an expert to check it.</p>
+<p class="analogia"><b>Where to use it:</b> A flyover for a history channel, museum, or tourism. <b>How to check:</b> Ask an expert to check the period details before you add narration.</p>
+<ul class="chips"><li>24.0 min to finish</li><li>reasoning level: Extra High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../../kit/../demos/08-egito/video.mp4">Watch the video</a></div>
+<details class="ver"><summary>See and copy the full prompt</summary><pre>Use Blender to recreate Ancient Egypt at its peak and render a cinematic 3D video of 25 to 30 seconds. Pyramids with smooth limestone, colossal pharaoh statues, grand temples, a crowded market, and wooden sailboats on the Nile. Realistic materials, golden desert light, windblown sand, volumetric light, and a camera that descends from an aerial view, passes through the market, and enters the mysterious interior of the temple. Include an epic Egyptian-inspired orchestral score. Surprise me.
+
+First make a low-resolution preview of the path from the river to the market. Hold the market scene for four seconds before entering the temple.
+
+Rules:
+- Work only in this folder. Use only original names, brands, and characters, or my own.
+- If a program is missing, explain which one and ask for permission before installing it.
+- Before saying you're done, open the result and look at it. If it's a video, extract some frames and check them one by one. Fix any blank screen, cut-off text, and unresponsive control.
+- At the end, tell me how to open the result and what came out weak.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copy this prompt</button></p><p><b>Second prompt, to fine-tune:</b> List every building, piece of clothing, and object in the scene with the period it belongs to, and point out what doesn't fit. Wait for my choice before changing anything.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d09">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Frames from the result</span><button type="button" data-btn>Pause</button></div><div class="tela" style="background-image:url(assets/q/09-0.jpg)" role="img" aria-label="Six moments from the result: A pixel art explainer"><img src="../assets/q/09-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="../assets/q/09-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="../assets/q/09-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="../assets/q/09-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="../assets/q/09-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="../assets/q/09-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Prompt 9</p>
+<h3>A pixel art explainer</h3>
+<p class="bom">Does pressing the elevator button ten times help?</p>
+<p>The video shows what happens behind the button, with humor and a surprise ending. How it works varies from one elevator to another, and the video says so.</p>
+<p class="analogia"><b>Where to use it:</b> A series of short videos about the science of everyday things. <b>How to check:</b> Check how the device really works before writing the twist.</p>
+<ul class="chips"><li>17.5 min to finish</li><li>reasoning level: Extra High</li></ul>
+<div class="acoes"><a class="btn ghost" href="../../kit/../demos/09-pixel/video.mp4">Watch the video</a></div>
+<details class="ver"><summary>See and copy the full prompt</summary><pre>Create a 45-second explainer video, 16:9, in pixel art, about what happens when you press the elevator's door close button over and over. Detailed 16-bit scenery, expressive characters, cutaways that show the mechanism inside, dramatic zooms, cinematic light, and rich pixel art shadows. Start with a curiosity hook, use fast-paced, good-humored narration, and end with a true and surprising twist. Only state what you're sure of; say &quot;in many elevators&quot; when it varies. Seamless transitions and synced sound effects. Surprise me.
+
+Freeze for a moment on the first press of the button. Cut to the controller and use a label to show what changed before the second press.
+
+Rules:
+- Work only in this folder. Use only original names, brands, and characters, or my own.
+- If a program is missing, explain which one and ask for permission before installing it.
+- Before saying you're done, open the result and look at it. If it's a video, extract some frames and check them one by one. Fix any blank screen, cut-off text, and unresponsive control.
+- At the end, tell me how to open the result and what came out weak.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copy this prompt</button></p><p><b>Second prompt, to fine-tune:</b> List every claim in the video and say whether it applies to all elevators or only some. Fix the narration and captions for anything that isn't universal.</p></details>
+</div>
+</article>
+<article class="jeito-l" id="d10">
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Frames from the result</span><button type="button" data-btn>Pause</button></div><div class="tela" style="background-image:url(assets/q/10-0.jpg)" role="img" aria-label="Six moments from the result: A house you can walk through"><img src="../assets/q/10-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="../assets/q/10-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="../assets/q/10-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="../assets/q/10-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="../assets/q/10-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="../assets/q/10-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="jl-txt">
+<p class="num">Prompt 10</p>
+<h3>A house you can walk through</h3>
+<p class="bom">You walk up to the house, open the door, and explore inside.</p>
+<p>It's a third-person tour, with a living room, kitchen, and a porch facing the ocean. On tight turns the feet still slide, and the hand may not touch the doorknob.</p>
+<p class="analogia"><b>Where to use it:</b> A virtual tour for a real estate listing. <b>How to check:</b> Test the stairs, the doors, and whether the camera goes through walls.</p>
+<ul class="chips"><li>26.3 min to finish</li><li>reasoning level: Extra High</li></ul>
+<div class="acoes"><a class="btn" href="../../kit/../demos/10-casa/">Enter the house</a> <a class="btn ghost" href="../../kit/../demos/10-casa/video.mp4">Watch the video</a></div>
+<details class="ver"><summary>See and copy the full prompt</summary><pre>Create a third-person 3D game that runs in the browser, with a single waterfront house as the entire setting. A weathered turquoise wooden house, raised, with a porch, stairs, palm trees, an old car, a motorcycle, and the ocean around it; a made-up place on the Brazilian coast. Convincing character movement, a smooth third-person camera, furnished interiors you can explore, doors that open, and proper collision. Realistic textures, good lighting, reflections on the water, palm trees in the wind, and a late-afternoon sun. Put everything into this property. Record a short video: walking up to the house, climbing the stairs, opening the door, and strolling around inside. Surprise me.
+
+Slow the character down near doors. Keep the camera from going through the walls and test the whole route, from the entrance to the porch.
+
+Rules:
+- Work only in this folder. Use only original names, brands, and characters, or my own.
+- If a program is missing, explain which one and ask for permission before installing it.
+- Before saying you're done, open the result and look at it. If it's a video, extract some frames and check them one by one. Fix any blank screen, cut-off text, and unresponsive control.
+- At the end, tell me how to open the result and what came out weak.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copy this prompt</button></p><p><b>Second prompt, to fine-tune:</b> Fix the feet that slide on turns and on the stairs, and the hand that doesn't touch the doorknob. Record the route from the entrance to the porch again.</p></details>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>Game and website</th><th>Animated video</th><th>3D scene</th></tr></thead>
+<tbody>
+<tr><th>Prompts</th><td>1, 5, 7, and 10</td><td>2, 3, 4, and 9</td><td>6 and 8</td></tr>
+<tr><th>What you get</th><td>a page that opens in the browser</td><td>a video with sound</td><td>a video with a moving camera</td></tr>
+<tr><th>Time in tests</th><td>17 to 26 min</td><td>13 to 24 min</td><td>24 to 28 min</td></tr>
+<tr><th>What to check first</th><td>controls and phone view</td><td>speech, captions, and facts</td><td>proportions and period details</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Important questions</p>
+<h2>Two questions before you start</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>Can I deliver this to a client?</h3>
+<p class="sub">As a prototype, yes. As a final product, only after you review it.</p>
+<div class="duas">
+<div class="bloco"><h3>What's ready to use</h3><ul class="lista sim">
+<li><div><strong>Showing the idea at work</strong><span>the client sees it and tries it, instead of imagining it.</span></div></li>
+<li><div><strong>Testing their taste</strong><span>change the color, pace, or story with a short prompt.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>What still needs review</h3><ul class="lista">
+<li><div><strong>Facts and time periods</strong><span>the AI can get things wrong. With Egypt, it mixed up eras.</span></div></li>
+<li><div><strong>Brands and images</strong><span>use your own characters and photos you have permission to use.</span></div></li>
+</ul></div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> it's an architect's scale model. It's convincing, but nobody lives in it.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>Will mine turn out just like yours?</h3>
+<p class="sub">Not exactly. The same prompt can give a different result every time.</p>
+<div class="duas">
+<div class="bloco"><h3>What changes</h3><p>The scenes, the colors, and the surprises. In the launch film, Astra made up stingrays of light that nobody asked for.</p></div>
+<div class="bloco"><h3>What helps you get it right</h3><p>Say what format you want and what to check. For video, also say how long it should be. Then use the second prompt.</p></div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> the same recipe in the hands of two cooks. The dish is the same, but the seasoning changes.</p>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Before you install</p>
+<h2>What you need, and what the kit doesn't promise</h2>
+<p class="sub">Just want to look? Open the results in <a href="#jeitos">The 10 prompts</a>. No installation needed.</p>
+<div class="duas">
+<div class="bloco">
+<h3>You need</h3>
+<ul class="lista sim">
+<li><div><strong>Codex with GPT-6.3 Astra.</strong><span>It's OpenAI's program where the AI creates files on your computer. The available model and usage limit depend on your plan.</span></div></li>
+<li><div><strong>Blender, for prompts 2, 6, and 8.</strong><span>It's a free 3D program. The other seven don't need it.</span></div></li>
+<li><div><strong>A computer with power to spare.</strong><span>3D scenes are demanding. We ran them on Linux with a graphics card.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>The kit doesn't promise</h3>
+<ul class="lista">
+<li><div><strong>Identical results.</strong><span>Each run is a new creation.</span></div></li>
+<li><div><strong>A product ready to sell.</strong><span>It's a strong start that still needs your review.</span></div></li>
+<li><div><strong>The same time on your computer.</strong><span>The minutes are from our machine.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">In practice</p>
+<h2>To get started, paste this prompt into Codex</h2>
+<ol class="tres">
+<li><p>Open <a href="https://openai.com/codex/" target="_blank" rel="noopener">Codex</a> and sign in with your OpenAI account. In the message box, choose an empty folder. Then, next to the send button, pick the GPT-6.3 Astra model and the reasoning level.</p></li>
+<li><p>Paste the prompt below. The AI helps you choose one and swap in your own theme.</p></li>
+<li><p>Say yes to the final text and let the AI work. Then check the result with the suggested test.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>This text is for the AI. You don't need to understand it, just copy it.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
+</div>
+<pre id="pedidoTxt">Read the file kit/PEDIDOS.md in the repository https://github.com/inematds/10-criative-astra63. It has ten creative prompts: game, movie, cartoon, website, and 3D scene.
+
+1. Ask what I want to create and who it's for. Wait for my answer.
+2. Suggest which of the ten prompts fits best and why, in plain language.
+3. Rewrite that prompt with my theme, without other people's brands or characters. Show me the text and wait for my yes.
+4. Once I say yes, build everything in a new folder. Don't touch any of my other files. If a program is missing, explain which one and ask permission before installing it.
+5. Before saying you're done, open the result, look at it, and fix any blank screen, cut-off text, or control that doesn't respond.
+6. At the end, tell me how to open the result, what came out weak, and which change to ask for first.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Just want a look, with nothing to install?</h3><p class="mut">Open the <a href="../../kit/../demos/01-corrida/">race</a>, the <a href="../../kit/../demos/07-console/">console</a>, or the <a href="../../kit/../demos/10-casa/">house</a> in your browser. It works best on a computer.</p></div>
+<div class="bloco"><h3>Where to download?</h3><p class="mut">There's no installer: the prompts are just text. The repository is <a href="https://github.com/inematds/10-criative-astra63" target="_blank" rel="noopener">github.com/inematds/10-criative-astra63</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands and files are in the <a href="https://github.com/inematds/10-criative-astra63/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/10-criative-astra63/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+</div>
+</div></div></section>
+
+<!-- VIDEO: explicavideo 10-criative-astra63 -->
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Measured</p>
+<h2>What happened when we ran all ten</h2>
+<div class="numeros">
+<div class="numero"><b>10 out of 10</b><span>delivered the result on the first run. Each prompt ran along with rules telling the AI to record, check the frames, and fix problems.</span></div>
+<div class="numero"><b>13 to 28 min</b><span>was the time each one took. Added together, they came to 3 hours and 31 minutes.</span></div>
+<div class="numero"><b>36% → 45%</b><span>is how far our Codex account's weekly limit moved during the tests.</span></div>
+<div class="numero"><b>4 out of 4</b><span>interactive projects opened in the browser, with no errors, from a fresh copy of the kit.</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">Run on December 13, 2026, with GPT-6.3 Astra in Codex; interactive projects tested on December 14, 2026. Times are in <a href="https://github.com/inematds/10-criative-astra63/blob/main/medidas.json" target="_blank" rel="noopener">medidas.json</a>. The exact test texts are in the prompts folder, and the rules are in ferramentas/regras.txt. In the prompts you copy here, we adapted the text to use your image and your name, and we added the rules at the end; this version hasn't been through a new run yet. The weak points of each result are listed in the NOTAS.md file in its folder.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Questions</p>
+<h2>Questions before you start</h2>
+<div class="faq">
+<details><summary>Do I need to know how to code?</summary><p>No. You write what you want and check the result. The AI writes the code.</p></details>
+<details><summary>Does it cost anything?</summary><p>The kit is free. Codex uses your OpenAI account, and the limit depends on your plan.</p></details>
+<details><summary>Can I use a different AI?</summary><p>You can try: the prompts are just text. We only tested them with GPT-6.3 Astra, so we don't know how well others do.</p></details>
+<details><summary>Does it work on phones?</summary><p>The videos do. The games were made for a keyboard and a wide screen, so expect them to be less comfortable on a phone.</p></details>
+<details><summary>Why don't any well-known brands show up?</summary><p>Because the result needs to be yours. The prompts ask for original cars, devices, and characters.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Which of your ideas is stuck because you can't code?</h2>
+<p>All ten prompts are free at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, right online.</p>
+<div class="cta"><a class="btn" href="#comecar">Copy the prompt and start</a></div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>10 Criative Astra · an INEMA kit</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/10-criative-astra63" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Light theme", "temaEscuro": "Dark theme", "copiado": "Copied", "avisoCopiado": "Prompt copied.", "selecione": "Select the text and copy", "pausar": "Pause", "repetir": "Replay"};
+(function(){
+  var K='10-criative-astra63-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

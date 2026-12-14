@@ -1,0 +1,9 @@
+Use como referência a foto do ambiente que eu anexei. Recrie esse ambiente no Blender como cena 3D hiper-realista, batendo disposição, móveis, cores, proporções, decoração e ângulo de câmera. Materiais fisicamente corretos, trama do tecido, veio da madeira, reflexos, sombras de contato e iluminação global (Cycles). Entregue um vídeo com a foto ao lado do render no mesmo ângulo e depois um passeio de câmera pelo ambiente. Construa tudo do zero.
+
+Renderize primeiro no mesmo ângulo da foto. Depois mova a câmera um metro em direção à janela, sem tirar os móveis do lugar.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.

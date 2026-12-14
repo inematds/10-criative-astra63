@@ -6,7 +6,7 @@
   "anexe": "nada, só texto",
   "uso_com_cliente": "Jogo de uma volta para um evento ou patrocinador de automobilismo.",
   "como_conferir": "Segure a tecla de direção durante a troca de câmera: o carro tem de continuar na pista.",
-  "segundo_pedido": "Mantenha velocidade e direção contínuas quando a câmera trocar. Deixe o contador de voltas visível nas duas vistas, para ficar claro que é a mesma corrida."
+  "segundo_pedido": "Facilite a primeira volta para quem nunca jogou: rivais mais lentos, uma seta antes de cada curva e o aviso das teclas na largada. Depois teste a volta inteira."
  },
  {
   "id": "02-massinha",
@@ -15,7 +15,7 @@
   "anexe": "nada, só texto",
   "uso_com_cliente": "Aula curta para aquário, escola ou museu.",
   "como_conferir": "Mostre a uma criança e pergunte o que o peixe descobriu.",
-  "segundo_pedido": "Faça o peixe soltar uma pergunta nos três primeiros segundos e mostre a resposta na imagem antes de o narrador explicar."
+  "segundo_pedido": "Varie as piscadas e o bater das nadadeiras, para o movimento não se repetir. Deixe a voz um pouco mais devagar e confira se a legenda acompanha a fala."
  },
  {
   "id": "03-lancamento",
@@ -33,16 +33,16 @@
   "anexe": "nada, só texto",
   "uso_com_cliente": "Anúncio curto para delivery, com dois personagens seus e um desafio ridículo.",
   "como_conferir": "Cada reação vem depois da fala que a provoca?",
-  "segundo_pedido": "Dê meio segundo de silêncio para quem perdeu reagir e mantenha os dois personagens no quadro quando a pizza chegar."
+  "segundo_pedido": "Crie mais uma expressão de rosto para cada personagem e troque uma piada falada por uma piada só de imagem. Mantenha a duração."
  },
  {
   "id": "05-site",
   "titulo": "Site a partir de uma imagem",
   "esforco": "high",
-  "anexe": "imagem da página (sua ou autorizada)",
+  "anexe": "a imagem da página (sua ou autorizada)",
   "uso_com_cliente": "Protótipo de página inicial para uma transportadora ou loja.",
   "como_conferir": "Compare cena, título e formulário com a imagem, no computador e no celular.",
-  "segundo_pedido": "Em 390 pixels de largura, ponha o formulário de coleta acima da cena e deixe os dois campos de endereço visíveis, sem rolagem lateral."
+  "segundo_pedido": "Troque os textos, a cor e o endereço pelos da minha empresa. Deixe claro na tela o que ainda é exemplo, como preço e rastreio."
  },
  {
   "id": "06-sala",
@@ -51,7 +51,7 @@
   "anexe": "foto do ambiente",
   "uso_com_cliente": "Prévia de um projeto para arquiteto ou designer de interiores.",
   "como_conferir": "Acerte primeiro o ângulo da foto; só depois mova a câmera.",
-  "segundo_pedido": "Renderize primeiro no mesmo ângulo da foto. Depois mova a câmera um metro em direção à janela, sem tirar do lugar sofá, tapete e luminária."
+  "segundo_pedido": "Compare o render com a foto e corrija as três diferenças mais visíveis de tamanho ou cor. Depois dê mais dobras ao tecido e mais variação ao veio da madeira."
  },
  {
   "id": "07-console",
@@ -59,7 +59,7 @@
   "esforco": "xhigh",
   "anexe": "nada, só texto",
   "uso_com_cliente": "Página de produto para uma marca de eletrônicos, com o aparelho dela.",
-  "como_conferir": "Role de volta: as peças encaixam? Meça os quadros por segundo no celular.",
+  "como_conferir": "Role de volta: as peças encaixam? No celular, veja se o movimento engasga.",
   "segundo_pedido": "Com o produto montado, as setas do teclado controlam o jogo. Quando a pessoa sair do jogo, devolva o controle para a página."
  },
  {
@@ -69,7 +69,7 @@
   "anexe": "nada, só texto",
   "uso_com_cliente": "Sobrevoo para canal de história, museu ou turismo.",
   "como_conferir": "Peça a alguém da área para conferir os detalhes de época antes de narrar.",
-  "segundo_pedido": "Faça antes uma prévia em baixa resolução do caminho do rio até o mercado. Segure a cena do mercado por quatro segundos antes de entrar no templo."
+  "segundo_pedido": "Liste cada construção, roupa e objeto da cena com a época a que pertence e aponte o que não combina. Espere a minha escolha antes de trocar."
  },
  {
   "id": "09-pixel",
@@ -78,15 +78,15 @@
   "anexe": "nada, só texto",
   "uso_com_cliente": "Série de vídeos curtos sobre a ciência das coisas do dia a dia.",
   "como_conferir": "Confira como o aparelho funciona de verdade antes de escrever a virada.",
-  "segundo_pedido": "Congele por um instante no primeiro aperto do botão. Corte para o controlador e mostre com um rótulo o que mudou antes do segundo aperto."
+  "segundo_pedido": "Liste cada afirmação do vídeo e diga se vale para todo elevador ou só para alguns. Corrija a fala e a legenda do que não for geral."
  },
  {
   "id": "10-casa",
   "titulo": "Casa para explorar andando",
   "esforco": "xhigh",
-  "anexe": "foto da casa (aqui rodou só com texto)",
+  "anexe": "nada, só texto",
   "uso_com_cliente": "Visita virtual para um anúncio de imóvel.",
   "como_conferir": "Teste escada, portas e se a câmera atravessa parede.",
-  "segundo_pedido": "Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das paredes e teste o caminho inteiro, da entrada até a varanda."
+  "segundo_pedido": "Corrija os pés que deslizam nas curvas e na escada e a mão que não encosta na maçaneta. Grave de novo o caminho da entrada até a varanda."
  }
 ]

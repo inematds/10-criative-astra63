@@ -1,0 +1,9 @@
+Crie um jogo 3D em terceira pessoa que roda no navegador, com uma única casa à beira d'água como cenário inteiro. Casa de madeira turquesa gasta pelo tempo, elevada, com varanda, escada, palmeiras, carro antigo, moto e o mar em volta; lugar inventado no litoral brasileiro. Movimento de personagem convincente, câmera em terceira pessoa suave, interiores mobiliados que dá para explorar, portas que abrem e colisão correta. Texturas realistas, boa iluminação, reflexo na água, palmeiras ao vento e sol de fim de tarde. Dedique tudo a essa propriedade. Grave um vídeo curto: andar até a casa, subir a escada, abrir a porta e passear por dentro. Me surpreenda.
+
+Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das paredes e teste o caminho inteiro, da entrada até a varanda.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.

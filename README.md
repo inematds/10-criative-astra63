@@ -18,7 +18,7 @@ Abrir no navegador: [corrida](https://inematds.github.io/10-criative-astra63/dem
 
 ## Comece por aqui
 
-Abra [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copie um pedido e cole no Codex, numa pasta vazia. Troque o tema pelo seu.
+Abra [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copie um pedido e cole no Codex, numa pasta vazia. Troque o tema pelo seu. Os textos exatos do nosso teste estão em `prompts/` e rodaram junto com `ferramentas/regras.txt`; os do kit foram adaptados para a sua imagem e o seu nome.
 
 ## O processo, do início ao fim
 
@@ -30,6 +30,7 @@ Abra [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copie um pedido e cole no Codex, numa p
 | 4 | Olhar os quadros do vídeo e ler `NOTAS.md` | abrir `demos/<pedido>/` | 🧠 você |
 | 5 | Pedir o ajuste | segundo pedido, em `kit/PEDIDOS.md` | 🧠 você · 🤖 Codex |
 | 6 | Somar os tempos | `python3 ferramentas/resumo.py` | ⚙️ script |
+| 7 | Gerar os pedidos para copiar | `python3 ferramentas/kit.py` | ⚙️ script |
 
 Os scripts e o `ferramentas/regras.txt` usam caminhos e programas da máquina do INEMA (voz local, fila da placa de vídeo). Em outro computador, ajuste ou cole só o pedido.
 
@@ -37,8 +38,8 @@ Os scripts e o `ferramentas/regras.txt` usam caminhos e programas da máquina do
 
 | Pasta | O quê |
 |---|---|
-| `kit/PEDIDOS.md` | os dez pedidos com uso, teste e ajuste |
-| `prompts/` | um arquivo por pedido e a ficha |
+| `kit/` | os dez pedidos para copiar, com uso, teste e ajuste |
+| `prompts/` | os textos exatos do nosso teste e a ficha |
 | `demos/` | código, capa, vídeo e notas de cada resultado |
 | `medidas.json` | tempo e nível de raciocínio de cada rodada |
 | `PLAYBOOK.md` | como refazer a rodada do zero |

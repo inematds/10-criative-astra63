@@ -1,0 +1,9 @@
+Crie um jogo de corrida 3D de monopostos (estilo fórmula, equipe e carros inventados) que roda no navegador. Cenários ricos e realistas, derrapagem que carrega turbo, itens de poder na pista, obstáculos que se movem e trechos variados. Numa parte da volta, a câmera sobe e o jogo vira, sem corte e sem tirar o controle do jogador, uma corrida 2D clássica vista de cima; depois volta ao 3D. Mostre volta, tempo, velocidade, item e minimapa. Construa tudo do zero.
+
+Mantenha velocidade e direção contínuas quando a câmera trocar. Deixe o contador de voltas visível nas duas vistas, para ficar claro que é a mesma corrida.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.

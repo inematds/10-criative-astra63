@@ -15,7 +15,7 @@ for(const [k,t] of Object.entries(T)){
  const cards=t[2].map((r,i)=>`<div class=c><img src="${b64(`guia/assets/${String(i+1).padStart(2,'0')}.jpg`)}"><span>${r}</span></div>`).join('');
  await p.setContent(`<style>${css}</style><h1>${t[0]}</h1><h2>${t[1]}</h2><div class=g style="grid-template-columns:repeat(5,1fr);grid-auto-rows:268px;margin-top:30px">${cards}</div><div class=f>INEMA.CLUB</div>`);
  await p.waitForTimeout(400);await p.screenshot({path:path.join(R,`guia/assets/banner${k}.jpg`),quality:86,type:'jpeg'});
- const ped=tira(fs.readFileSync(path.join(R,'prompts/01-corrida.txt'),'utf8').slice(0,330));
+ const ped=tira(fs.readFileSync(path.join(R,'prompts/01-corrida.txt'),'utf8').slice(0,262));
  const g=[`<div style="padding:26px;font:500 25px/1.5 'JetBrains Mono',monospace;color:#d8d8de;background:#17171d;height:100%">${ped}…</div>`,`<img src="${b64('guia/assets/q/01-1.jpg')}">`,`<img src="${b64('guia/assets/q/01-3.jpg')}">`];
  await p.setContent(`<style>${css}.c span{font-size:29px}</style><h1>${t[3]}</h1><div class=g style="grid-template-columns:repeat(3,1fr);grid-auto-rows:540px;margin-top:44px">${g.map((x,i)=>`<div class=c>${x}<span>${t[4][i]}</span></div>`).join('')}</div><div class=f>INEMA.CLUB</div>`);
  await p.waitForTimeout(400);await p.screenshot({path:path.join(R,`guia/assets/banner-grade${k}.jpg`),quality:86,type:'jpeg'});}

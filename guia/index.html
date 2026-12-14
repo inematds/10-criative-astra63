@@ -279,10 +279,10 @@
   .q-img img{display:block;width:100%;height:100%;object-fit:cover}
   .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
 
-.scan .tela{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000}
+.scan .tela{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000 center/cover}
 .scan .tela img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .scan .tela img[data-at]{opacity:0;transition:opacity .35s}.scan .tela img[data-at].on{opacity:1}.scan .tela img[data-at="0"]{opacity:1}
-.acoes{display:flex;flex-wrap:wrap;gap:10px}.publicos{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.cop.feito::after{content:' ✓'}.acoes{display:flex;flex-wrap:wrap;gap:10px}.publicos{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .ver{border:1px solid var(--line);border-radius:12px;padding:10px 14px}.ver summary{cursor:pointer;font-weight:600;min-height:32px;display:flex;align-items:center}
 .ver pre{white-space:pre-wrap;overflow-wrap:anywhere;font:400 .86rem/1.6 ui-monospace,Menlo,Consolas,monospace;margin:10px 0}
 </style>
@@ -306,7 +306,7 @@
 <span class="marcao"><span class="nm">10 Criative</span> <span class="esp">pedidos prontos para o GPT-6.3 Astra</span></span><span class="vh">: </span>
 <span class="manchete"><span class="l">Você descreve a ideia.</span> <span class="l">O Astra constrói.</span> <span class="l">Sai jogo, filme ou site.</span></span>
 </h1>
-<p class="lead">Você tem a ideia, mas não sabe programar nem animar. Aqui estão dez pedidos prontos para o GPT-6.3 Astra, a IA da OpenAI. Rodamos os dez e cada um virou um resultado que você pode ver, e quatro deles dá para usar no navegador. Copie um, troque o tema pelo seu e comece.</p>
+<p class="lead">Você tem a ideia, mas não sabe programar nem animar. Aqui estão dez pedidos prontos para o GPT-6.3 Astra, a IA da OpenAI. Testamos os dez: todos viraram algo que você pode ver, e quatro abrem no navegador. Copie um, troque o tema pelo seu e comece.</p>
 </div>
 <figure class="f2"><img alt="Dez quadros reais dos resultados: corrida, massinha, filme, comédia, site, sala, console, Egito, pixel art e casa" height="900" src="assets/banner.jpg" width="1600"/></figure>
 <div class="h-bot">
@@ -317,7 +317,7 @@
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>O kit é grátis. Você usa a sua própria conta do Codex.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Não precisa programar: o pedido é um texto em português.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Dez resultados em dez pedidos, sem refazer nenhum, em 13/12/2026.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Testamos em 13/12/2026: dez resultados, cada um numa rodada só.</span></li>
 </ul>
 </div>
 <figure class="f1"><img alt="Casa turquesa à beira-mar, em 3D, criada a partir de um pedido" height="720" src="assets/hero.jpg" width="1280"/></figure>
@@ -374,7 +374,7 @@
 <article class="passo">
 <header><span class="n">2</span><h3>O Astra constrói e testa</h3></header>
 <div class="quem"><span class="tag ia">A IA</span><p>Escreve o código, desenha, monta o som e olha o próprio resultado antes de entregar.</p></div>
-<p class="porque"><span>Por quê</span> O pedido manda conferir. Sem isso, a IA pode dizer que terminou com uma tela vazia.</p>
+<p class="porque"><span>Por quê</span> Cada pedido termina com a ordem de abrir e olhar o resultado. Sem isso, a IA pode dizer que terminou com uma tela vazia.</p>
 </article>
 <article class="passo">
 <header><span class="n">3</span><h3>Você confere e pede um ajuste</h3></header>
@@ -387,152 +387,212 @@
 <section id="jeitos"><div class="wrap">
 <p class="kicker">Os 10 pedidos</p>
 <h2>Veja o resultado, jogue e copie</h2>
-<p class="sub">Todas as imagens são quadros reais do que o Astra entregou. Nomes, marcas e personagens são inventados.</p>
+<p class="sub">Todas as imagens são quadros reais do que o Astra entregou. Nomes, marcas e personagens são inventados. Os pedidos têm palavras técnicas, como "paralaxe": elas são para a IA.</p>
 <div class="jeitos-l">
 <article class="jeito-l" id="d01">
-<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Corrida que vira 2D no meio da volta"><img src="assets/q/01-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/01-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/01-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/01-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/01-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/01-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" style="background-image:url(assets/q/01-0.jpg)" role="img" aria-label="Seis momentos do resultado: Corrida que vira 2D no meio da volta"><img src="assets/q/01-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/01-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/01-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/01-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/01-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/01-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
 <div class="jl-txt">
 <p class="num">Pedido 1</p>
 <h3>Corrida que vira 2D no meio da volta</h3>
 <p class="bom">Você corre em 3D e, sem soltar o volante, a pista vira um jogo 2D visto de cima.</p>
 <p>O jogo tem derrapagem, turbo, itens e minimapa. A direção ajuda você a seguir a pista e o jogo foi testado no teclado; os botões de toque são experimentais.</p>
 <p class="analogia"><b>Onde usar:</b> Jogo de uma volta para um evento ou patrocinador de automobilismo. <b>Como conferir:</b> Segure a tecla de direção durante a troca de câmera: o carro tem de continuar na pista.</p>
-<ul class="chips"><li>23,5 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<ul class="chips"><li>23,5 min para ficar pronto</li><li>nível de raciocínio: Extra High</li></ul>
 <div class="acoes"><a class="btn" href="../kit/../demos/01-corrida/">Jogar agora</a> <a class="btn ghost" href="../kit/../demos/01-corrida/video.mp4">Ver o vídeo</a></div>
-<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um jogo de corrida 3D de monopostos (estilo fórmula, equipe e carros inventados) que roda no navegador. Cenários ricos e realistas, derrapagem que carrega turbo, itens de poder na pista, obstáculos que se movem e trechos variados. Numa parte da volta, a câmera sobe e o jogo vira, sem corte e sem tirar o controle do jogador, uma corrida 2D clássica vista de cima; depois volta ao 3D. Mostre volta, tempo, velocidade, item e minimapa. Construa tudo do zero.
+<details class="ver"><summary>Ver e copiar o pedido inteiro</summary><pre>Crie um jogo de corrida 3D de monopostos (estilo fórmula, equipe e carros inventados) que roda no navegador. Cenários ricos e realistas, derrapagem que carrega turbo, itens de poder na pista, obstáculos que se movem e trechos variados. Numa parte da volta, a câmera sobe e o jogo vira, sem corte e sem tirar o controle do jogador, uma corrida 2D clássica vista de cima; depois volta ao 3D. Mostre volta, tempo, velocidade, item e minimapa. Construa tudo do zero.
 
-Mantenha velocidade e direção contínuas quando a câmera trocar. Deixe o contador de voltas visível nas duas vistas, para ficar claro que é a mesma corrida.</pre><p><b>Segundo pedido, para ajustar:</b> Mantenha velocidade e direção contínuas quando a câmera trocar. Deixe o contador de voltas visível nas duas vistas, para ficar claro que é a mesma corrida.</p></details>
+Mantenha velocidade e direção contínuas quando a câmera trocar. Deixe o contador de voltas visível nas duas vistas, para ficar claro que é a mesma corrida.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copiar este pedido</button></p><p><b>Segundo pedido, para ajustar:</b> Facilite a primeira volta para quem nunca jogou: rivais mais lentos, uma seta antes de cada curva e o aviso das teclas na largada. Depois teste a volta inteira.</p></details>
 </div>
 </article>
 <article class="jeito-l" id="d02">
-<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Aula de ciência em massinha"><img src="assets/q/02-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/02-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/02-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/02-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/02-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/02-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" style="background-image:url(assets/q/02-0.jpg)" role="img" aria-label="Seis momentos do resultado: Aula de ciência em massinha"><img src="assets/q/02-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/02-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/02-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/02-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/02-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/02-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
 <div class="jl-txt">
 <p class="num">Pedido 2</p>
 <h3>Aula de ciência em massinha</h3>
 <p class="bom">Um peixe pergunta, e o recife de coral responde.</p>
 <p>São 45 segundos de aula com personagens de massinha feitos no Blender, um programa gratuito de 3D, e narração em português. Alguns movimentos se repetem e a boca não acompanha cada som.</p>
 <p class="analogia"><b>Onde usar:</b> Aula curta para aquário, escola ou museu. <b>Como conferir:</b> Mostre a uma criança e pergunte o que o peixe descobriu.</p>
-<ul class="chips"><li>24,1 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<ul class="chips"><li>24,1 min para ficar pronto</li><li>nível de raciocínio: Extra High</li></ul>
 <div class="acoes"><a class="btn ghost" href="../kit/../demos/02-massinha/video.mp4">Ver o vídeo</a></div>
-<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um vídeo explicativo de 45 segundos, 16:9, em animação de massinha, sobre a vida secreta dos recifes de coral, seguindo um peixinho curioso numa aventura. Bichos modelados à mão, corais coloridos, textura de massinha com marcas de dedo, movimento de stop motion (animado em 12 quadros por segundo), luz submarina de cinema, sombras suaves, partículas flutuando, narração divertida e transições mágicas que deixem a ciência fácil de entender. A ciência precisa estar certa. Use Blender. Construa tudo do zero.
+<details class="ver"><summary>Ver e copiar o pedido inteiro</summary><pre>Crie um vídeo explicativo de 45 segundos, 16:9, em animação de massinha, sobre a vida secreta dos recifes de coral, seguindo um peixinho curioso numa aventura. Bichos modelados à mão, corais coloridos, textura de massinha com marcas de dedo, movimento de stop motion (animado em 12 quadros por segundo), luz submarina de cinema, sombras suaves, partículas flutuando, narração divertida e transições mágicas que deixem a ciência fácil de entender. A ciência precisa estar certa. Use Blender. Construa tudo do zero.
 
-Faça o peixe soltar uma pergunta nos três primeiros segundos e mostre a resposta na imagem antes de o narrador explicar.</pre><p><b>Segundo pedido, para ajustar:</b> Faça o peixe soltar uma pergunta nos três primeiros segundos e mostre a resposta na imagem antes de o narrador explicar.</p></details>
+Faça o peixe soltar uma pergunta nos três primeiros segundos e mostre a resposta na imagem antes de o narrador explicar.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copiar este pedido</button></p><p><b>Segundo pedido, para ajustar:</b> Varie as piscadas e o bater das nadadeiras, para o movimento não se repetir. Deixe a voz um pouco mais devagar e confira se a legenda acompanha a fala.</p></details>
 </div>
 </article>
 <article class="jeito-l" id="d03">
-<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Filme de lançamento"><img src="assets/q/03-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/03-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/03-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/03-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/03-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/03-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" style="background-image:url(assets/q/03-0.jpg)" role="img" aria-label="Seis momentos do resultado: Filme de lançamento"><img src="assets/q/03-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/03-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/03-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/03-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/03-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/03-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
 <div class="jl-txt">
 <p class="num">Pedido 3</p>
 <h3>Filme de lançamento</h3>
 <p class="bom">Uma frase digitada vira mar, arraias de luz e uma galáxia.</p>
 <p>O pedido deu liberdade total. As arraias foram ideia do Astra: ninguém pediu. É o modelo para um vídeo de lançamento com o nome do seu produto no final.</p>
 <p class="analogia"><b>Onde usar:</b> Teaser de lançamento: troque o título pelo nome do produto do cliente. <b>Como conferir:</b> Veja no celular: dá tempo de ler o nome no final?</p>
-<ul class="chips"><li>18,2 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<ul class="chips"><li>18,2 min para ficar pronto</li><li>nível de raciocínio: Extra High</li></ul>
 <div class="acoes"><a class="btn ghost" href="../kit/../demos/03-lancamento/video.mp4">Ver o vídeo</a></div>
-<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um filme de apresentação de 30 a 40 segundos sobre a ideia &quot;uma frase vira um universo&quot;, com as ferramentas que preferir. Movimento muito fluido, imagens marcantes, transições sem corte aparente e uma história que leva quem assiste de um único pedido digitado até um universo inteiro. Use letras grandes, elementos 3D, câmera criativa e surpresas visuais. Feche com o título &quot;ASTRA 6.3 · feito com um pedido&quot;. Você tem liberdade total. Me surpreenda.</pre><p><b>Segundo pedido, para ajustar:</b> Faça uma versão de 15 segundos para a página do produto. O último movimento da cena deve virar o logotipo, e o nome fica dois segundos parado.</p></details>
+<details class="ver"><summary>Ver e copiar o pedido inteiro</summary><pre>Crie um filme de apresentação de 30 a 40 segundos sobre a ideia &quot;uma frase vira um universo&quot;, com as ferramentas que preferir. Movimento muito fluido, imagens marcantes, transições sem corte aparente e uma história que leva quem assiste de um único pedido digitado até um universo inteiro. Use letras grandes, elementos 3D, câmera criativa e surpresas visuais. Feche com o título &quot;[NOME DO SEU PRODUTO]&quot;. Você tem liberdade total. Me surpreenda.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copiar este pedido</button></p><p><b>Segundo pedido, para ajustar:</b> Faça uma versão de 15 segundos para a página do produto. O último movimento da cena deve virar o logotipo, e o nome fica dois segundos parado.</p></details>
 </div>
 </article>
 <article class="jeito-l" id="d04">
-<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Desenho animado com piada"><img src="assets/q/04-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/04-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/04-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/04-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/04-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/04-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" style="background-image:url(assets/q/04-0.jpg)" role="img" aria-label="Seis momentos do resultado: Desenho animado com piada"><img src="assets/q/04-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/04-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/04-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/04-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/04-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/04-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
 <div class="jl-txt">
 <p class="num">Pedido 4</p>
 <h3>Desenho animado com piada</h3>
 <p class="bom">Dois rivais tentam provar qual IA é melhor pedindo uma pizza.</p>
 <p>Roteiro, desenho, vozes e piada saíram do mesmo pedido. As vozes são sintéticas e as frases curtas soam um pouco mecânicas.</p>
 <p class="analogia"><b>Onde usar:</b> Anúncio curto para delivery, com dois personagens seus e um desafio ridículo. <b>Como conferir:</b> Cada reação vem depois da fala que a provoca?</p>
-<ul class="chips"><li>13,0 min para ficar pronto</li><li>raciocínio High</li></ul>
+<ul class="chips"><li>13,0 min para ficar pronto</li><li>nível de raciocínio: High</li></ul>
 <div class="acoes"><a class="btn ghost" href="../kit/../demos/04-comedia/video.mp4">Ver o vídeo</a></div>
-<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um desenho animado 2D de 45 segundos, 16:9, com dois fundadores rivais de IA (personagens originais, Vico e Bia) numa comédia de ficção científica caótica. Vico tenta provar que a IA dele é melhor que a da Bia com experimentos cada vez mais absurdos para resolver uma coisa simples: pedir uma pizza. Diálogo afiado em português, rostos exagerados, animação fluida de personagem, metáforas visuais espertas, legenda na tela. História completa, com transições sem emenda e um final engraçado que ninguém espera. Me surpreenda.
+<details class="ver"><summary>Ver e copiar o pedido inteiro</summary><pre>Crie um desenho animado 2D de 45 segundos, 16:9, com dois fundadores rivais de IA (personagens originais, Vico e Bia) numa comédia de ficção científica caótica. Vico tenta provar que a IA dele é melhor que a da Bia com experimentos cada vez mais absurdos para resolver uma coisa simples: pedir uma pizza. Diálogo afiado em português, rostos exagerados, animação fluida de personagem, metáforas visuais espertas, legenda na tela. História completa, com transições sem emenda e um final engraçado que ninguém espera. Me surpreenda.
 
-Dê meio segundo de silêncio para quem perdeu reagir e mantenha os dois personagens no quadro quando a pizza chegar.</pre><p><b>Segundo pedido, para ajustar:</b> Dê meio segundo de silêncio para quem perdeu reagir e mantenha os dois personagens no quadro quando a pizza chegar.</p></details>
+Dê meio segundo de silêncio para quem perdeu reagir e mantenha os dois personagens no quadro quando a pizza chegar.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copiar este pedido</button></p><p><b>Segundo pedido, para ajustar:</b> Crie mais uma expressão de rosto para cada personagem e troque uma piada falada por uma piada só de imagem. Mantenha a duração.</p></details>
 </div>
 </article>
 <article class="jeito-l" id="d05">
-<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Site a partir de uma imagem"><img src="assets/q/05-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/05-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/05-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/05-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/05-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/05-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" style="background-image:url(assets/q/05-0.jpg)" role="img" aria-label="Seis momentos do resultado: Site a partir de uma imagem"><img src="assets/q/05-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/05-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/05-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/05-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/05-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/05-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
 <div class="jl-txt">
 <p class="num">Pedido 5</p>
 <h3>Site a partir de uma imagem</h3>
-<p class="bom">A imagem de uma página vira um site que funciona.</p>
-<p>A van sai do galpão, as caixas andam na esteira e os campos recebem endereço. Preço e rastreio são de mentira: é um protótipo para mostrar ao cliente, não uma loja pronta.</p>
+<p class="bom">Você anexa a imagem de uma página e ela vira um site que abre no navegador.</p>
+<p>No nosso teste, a imagem de referência foi criada pela própria IA: um serviço de entregas inventado. A van sai do galpão e os campos recebem endereço. Preço e rastreio são de exemplo: é um protótipo, não uma loja pronta.</p>
 <p class="analogia"><b>Onde usar:</b> Protótipo de página inicial para uma transportadora ou loja. <b>Como conferir:</b> Compare cena, título e formulário com a imagem, no computador e no celular.</p>
-<ul class="chips"><li>16,8 min para ficar pronto</li><li>raciocínio High</li></ul>
+<ul class="chips"><li>16,8 min para ficar pronto</li><li>nível de raciocínio: High</li></ul>
 <div class="acoes"><a class="btn" href="../kit/../demos/05-site/">Abrir o site</a> <a class="btn ghost" href="../kit/../demos/05-site/video.mp4">Ver o vídeo</a></div>
-<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Primeiro, crie com image_gen a imagem referencia.png: a página inicial de um serviço de entregas inventado chamado &quot;Vai Já&quot;, com cena 3D isométrica de um galpão branco e laranja, esteira com caixas e uma van branca. Depois recrie essa página em código, batendo layout, tipografia, espaçamento, cores e detalhes o mais perto possível da referência, com a cena feita em 3D de verdade e animada: as caixas andam na esteira e a van sai do galpão. Menu, campos e botões funcionam, há efeitos ao passar o mouse e o layout se adapta ao celular. No demo.mp4, comece mostrando a referência ao lado do resultado. Se algo do pedido não bater com a imagem, siga a imagem e anote.
+<details class="ver"><summary>Ver e copiar o pedido inteiro</summary><pre>Use como referência a imagem da página que eu anexei. Recrie essa página em código, batendo layout, tipografia, espaçamento, cores e detalhes o mais perto possível da referência, com a cena principal feita em 3D de verdade e animada. Menu, campos e botões funcionam, há efeitos ao passar o mouse e o layout se adapta ao celular. Se algo do pedido não bater com a imagem, siga a imagem e anote.
 
-Em 390 pixels de largura, ponha o formulário de coleta acima da cena e deixe os dois campos de endereço visíveis, sem rolagem lateral.</pre><p><b>Segundo pedido, para ajustar:</b> Em 390 pixels de largura, ponha o formulário de coleta acima da cena e deixe os dois campos de endereço visíveis, sem rolagem lateral.</p></details>
+Em 390 pixels de largura, ponha o formulário de coleta acima da cena e deixe os dois campos de endereço visíveis, sem rolagem lateral.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copiar este pedido</button></p><p><b>Segundo pedido, para ajustar:</b> Troque os textos, a cor e o endereço pelos da minha empresa. Deixe claro na tela o que ainda é exemplo, como preço e rastreio.</p></details>
 </div>
 </article>
 <article class="jeito-l" id="d06">
-<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Sala em 3D a partir de uma foto"><img src="assets/q/06-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/06-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/06-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/06-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/06-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/06-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" style="background-image:url(assets/q/06-0.jpg)" role="img" aria-label="Seis momentos do resultado: Sala em 3D a partir de uma foto"><img src="assets/q/06-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/06-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/06-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/06-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/06-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/06-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
 <div class="jl-txt">
 <p class="num">Pedido 6</p>
 <h3>Sala em 3D a partir de uma foto</h3>
-<p class="bom">Uma foto de sala vira um ambiente em 3D por onde a câmera passeia.</p>
-<p>Primeiro ele acerta o ângulo da foto; depois anda até a mesa. O tecido e a madeira saem mais lisos que na foto, e uma foto só não revela todas as medidas.</p>
+<p class="bom">Você anexa a foto de um ambiente e recebe uma versão em 3D por onde a câmera passeia.</p>
+<p>No nosso teste, a foto foi criada pela própria IA; ainda não testamos com foto de casa real. Primeiro ele acerta o ângulo, depois anda até a mesa. O tecido e a madeira saem mais lisos que na foto, e uma foto só não revela todas as medidas.</p>
 <p class="analogia"><b>Onde usar:</b> Prévia de um projeto para arquiteto ou designer de interiores. <b>Como conferir:</b> Acerte primeiro o ângulo da foto; só depois mova a câmera.</p>
-<ul class="chips"><li>27,7 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<ul class="chips"><li>27,7 min para ficar pronto</li><li>nível de raciocínio: Extra High</li></ul>
 <div class="acoes"><a class="btn ghost" href="../kit/../demos/06-sala/video.mp4">Ver o vídeo</a></div>
-<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Primeiro, crie com image_gen a imagem referencia.png: foto de arquitetura de uma sala de estar aconchegante com área de jantar ao fundo, madeira, tapete estampado, sofá claro e luminária redonda. Depois recrie esse ambiente no Blender como cena 3D hiper-realista, batendo disposição, móveis, cores, proporções, decoração e ângulo de câmera. Materiais fisicamente corretos, trama do tecido, veio da madeira, reflexos, sombras de contato e iluminação global (Cycles). No demo.mp4: a referência ao lado do render no mesmo ângulo e depois um passeio de câmera do sofá até a mesa de jantar. Construa tudo do zero.
+<details class="ver"><summary>Ver e copiar o pedido inteiro</summary><pre>Use como referência a foto do ambiente que eu anexei. Recrie esse ambiente no Blender como cena 3D hiper-realista, batendo disposição, móveis, cores, proporções, decoração e ângulo de câmera. Materiais fisicamente corretos, trama do tecido, veio da madeira, reflexos, sombras de contato e iluminação global (Cycles). Entregue um vídeo com a foto ao lado do render no mesmo ângulo e depois um passeio de câmera pelo ambiente. Construa tudo do zero.
 
-Renderize primeiro no mesmo ângulo da foto. Depois mova a câmera um metro em direção à janela, sem tirar do lugar sofá, tapete e luminária.</pre><p><b>Segundo pedido, para ajustar:</b> Renderize primeiro no mesmo ângulo da foto. Depois mova a câmera um metro em direção à janela, sem tirar do lugar sofá, tapete e luminária.</p></details>
+Renderize primeiro no mesmo ângulo da foto. Depois mova a câmera um metro em direção à janela, sem tirar os móveis do lugar.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copiar este pedido</button></p><p><b>Segundo pedido, para ajustar:</b> Compare o render com a foto e corrija as três diferenças mais visíveis de tamanho ou cor. Depois dê mais dobras ao tecido e mais variação ao veio da madeira.</p></details>
 </div>
 </article>
 <article class="jeito-l" id="d07">
-<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Produto que se desmonta ao rolar a página"><img src="assets/q/07-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/07-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/07-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/07-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/07-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/07-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" style="background-image:url(assets/q/07-0.jpg)" role="img" aria-label="Seis momentos do resultado: Produto que se desmonta ao rolar a página"><img src="assets/q/07-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/07-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/07-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/07-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/07-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/07-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
 <div class="jl-txt">
 <p class="num">Pedido 7</p>
 <h3>Produto que se desmonta ao rolar a página</h3>
 <p class="bom">Role a página e o aparelho se abre peça por peça.</p>
 <p>Role de volta e ele se monta de novo. Montado, dá para jogar dois joguinhos na tela dele. No celular em pé, os detalhes da placa ficam pequenos.</p>
-<p class="analogia"><b>Onde usar:</b> Página de produto para uma marca de eletrônicos, com o aparelho dela. <b>Como conferir:</b> Role de volta: as peças encaixam? Meça os quadros por segundo no celular.</p>
-<ul class="chips"><li>19,8 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<p class="analogia"><b>Onde usar:</b> Página de produto para uma marca de eletrônicos, com o aparelho dela. <b>Como conferir:</b> Role de volta: as peças encaixam? No celular, veja se o movimento engasga.</p>
+<ul class="chips"><li>19,8 min para ficar pronto</li><li>nível de raciocínio: Extra High</li></ul>
 <div class="acoes"><a class="btn" href="../kit/../demos/07-console/">Jogar agora</a> <a class="btn ghost" href="../kit/../demos/07-console/video.mp4">Ver o vídeo</a></div>
-<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um site interativo 3D de um console portátil inventado, o &quot;INEMA POCKET&quot;, com fundo azul cobalto, visual de desenho técnico em linhas brancas translúcidas, circuitos delicados e tipografia retrô minimalista. Começa montado, de frente, com um joguinho espacial em pixel art rodando na tela. Ao rolar a página, o console gira para três quartos e se separa em carcaça, pilhas, placa, tela, cartucho e botões numa vista explodida horizontal, ligada por linhas finas; rolando de volta, remonta ao contrário sem emenda. Inclua paralaxe, moldura branca fina, escolha entre dois jogos jogáveis de verdade pelo teclado e botão de som. Construa do zero, com animação de 60 quadros por segundo.</pre><p><b>Segundo pedido, para ajustar:</b> Com o produto montado, as setas do teclado controlam o jogo. Quando a pessoa sair do jogo, devolva o controle para a página.</p></details>
+<details class="ver"><summary>Ver e copiar o pedido inteiro</summary><pre>Crie um site interativo 3D de um console portátil inventado, o &quot;[NOME DO SEU APARELHO]&quot;, com fundo azul cobalto, visual de desenho técnico em linhas brancas translúcidas, circuitos delicados e tipografia retrô minimalista. Começa montado, de frente, com um joguinho espacial em pixel art rodando na tela. Ao rolar a página, o console gira para três quartos e se separa em carcaça, pilhas, placa, tela, cartucho e botões numa vista explodida horizontal, ligada por linhas finas; rolando de volta, remonta ao contrário sem emenda. Inclua paralaxe, moldura branca fina, escolha entre dois jogos jogáveis de verdade pelo teclado e botão de som. Construa do zero, com animação de 60 quadros por segundo.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copiar este pedido</button></p><p><b>Segundo pedido, para ajustar:</b> Com o produto montado, as setas do teclado controlam o jogo. Quando a pessoa sair do jogo, devolva o controle para a página.</p></details>
 </div>
 </article>
 <article class="jeito-l" id="d08">
-<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Voo por uma cidade antiga"><img src="assets/q/08-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/08-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/08-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/08-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/08-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/08-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" style="background-image:url(assets/q/08-0.jpg)" role="img" aria-label="Seis momentos do resultado: Voo por uma cidade antiga"><img src="assets/q/08-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/08-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/08-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/08-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/08-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/08-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
 <div class="jl-txt">
 <p class="num">Pedido 8</p>
 <h3>Voo por uma cidade antiga</h3>
 <p class="bom">A câmera desce das pirâmides, cruza o mercado e entra no templo.</p>
 <p>É um sobrevoo de 28 segundos com trilha própria. A cidade é inventada e mistura épocas: para uso em aula, peça a alguém da área para conferir.</p>
 <p class="analogia"><b>Onde usar:</b> Sobrevoo para canal de história, museu ou turismo. <b>Como conferir:</b> Peça a alguém da área para conferir os detalhes de época antes de narrar.</p>
-<ul class="chips"><li>24,0 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<ul class="chips"><li>24,0 min para ficar pronto</li><li>nível de raciocínio: Extra High</li></ul>
 <div class="acoes"><a class="btn ghost" href="../kit/../demos/08-egito/video.mp4">Ver o vídeo</a></div>
-<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Use o Blender para recriar o Egito Antigo no auge e renderize um vídeo 3D cinematográfico de 25 a 30 segundos. Pirâmides com calcário liso, estátuas colossais de faraó, templos grandiosos, mercado cheio de gente e barcos de madeira a vela no Nilo. Materiais realistas, luz dourada do deserto, areia no vento, luz volumétrica e câmera que desce da vista aérea, passa pelo mercado e entra no interior misterioso do templo. Inclua uma trilha orquestral épica de inspiração egípcia. Me surpreenda.
+<details class="ver"><summary>Ver e copiar o pedido inteiro</summary><pre>Use o Blender para recriar o Egito Antigo no auge e renderize um vídeo 3D cinematográfico de 25 a 30 segundos. Pirâmides com calcário liso, estátuas colossais de faraó, templos grandiosos, mercado cheio de gente e barcos de madeira a vela no Nilo. Materiais realistas, luz dourada do deserto, areia no vento, luz volumétrica e câmera que desce da vista aérea, passa pelo mercado e entra no interior misterioso do templo. Inclua uma trilha orquestral épica de inspiração egípcia. Me surpreenda.
 
-Faça antes uma prévia em baixa resolução do caminho do rio até o mercado. Segure a cena do mercado por quatro segundos antes de entrar no templo.</pre><p><b>Segundo pedido, para ajustar:</b> Faça antes uma prévia em baixa resolução do caminho do rio até o mercado. Segure a cena do mercado por quatro segundos antes de entrar no templo.</p></details>
+Faça antes uma prévia em baixa resolução do caminho do rio até o mercado. Segure a cena do mercado por quatro segundos antes de entrar no templo.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copiar este pedido</button></p><p><b>Segundo pedido, para ajustar:</b> Liste cada construção, roupa e objeto da cena com a época a que pertence e aponte o que não combina. Espere a minha escolha antes de trocar.</p></details>
 </div>
 </article>
 <article class="jeito-l" id="d09">
-<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Explicação em pixel art"><img src="assets/q/09-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/09-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/09-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/09-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/09-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/09-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" style="background-image:url(assets/q/09-0.jpg)" role="img" aria-label="Seis momentos do resultado: Explicação em pixel art"><img src="assets/q/09-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/09-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/09-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/09-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/09-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/09-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
 <div class="jl-txt">
 <p class="num">Pedido 9</p>
 <h3>Explicação em pixel art</h3>
 <p class="bom">Apertar dez vezes o botão do elevador adianta?</p>
 <p>O vídeo mostra o que acontece atrás do botão, com humor e um final inesperado. O funcionamento varia de um elevador para outro, e o vídeo diz isso.</p>
 <p class="analogia"><b>Onde usar:</b> Série de vídeos curtos sobre a ciência das coisas do dia a dia. <b>Como conferir:</b> Confira como o aparelho funciona de verdade antes de escrever a virada.</p>
-<ul class="chips"><li>17,5 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<ul class="chips"><li>17,5 min para ficar pronto</li><li>nível de raciocínio: Extra High</li></ul>
 <div class="acoes"><a class="btn ghost" href="../kit/../demos/09-pixel/video.mp4">Ver o vídeo</a></div>
-<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um vídeo explicativo de 45 segundos, 16:9, em pixel art, sobre o que acontece quando você aperta várias vezes o botão de fechar a porta do elevador. Cenários detalhados de 16 bits, personagens expressivos, cortes que mostram o mecanismo por dentro, zooms dramáticos, luz de cinema e sombras ricas em pixel art. Comece com um gancho de curiosidade, use narração bem-humorada em ritmo rápido e termine com uma virada verdadeira e surpreendente. Só afirme o que você tem certeza; diga &quot;em muitos elevadores&quot; quando variar. Transições sem emenda e efeitos sonoros sincronizados. Me surpreenda.
+<details class="ver"><summary>Ver e copiar o pedido inteiro</summary><pre>Crie um vídeo explicativo de 45 segundos, 16:9, em pixel art, sobre o que acontece quando você aperta várias vezes o botão de fechar a porta do elevador. Cenários detalhados de 16 bits, personagens expressivos, cortes que mostram o mecanismo por dentro, zooms dramáticos, luz de cinema e sombras ricas em pixel art. Comece com um gancho de curiosidade, use narração bem-humorada em ritmo rápido e termine com uma virada verdadeira e surpreendente. Só afirme o que você tem certeza; diga &quot;em muitos elevadores&quot; quando variar. Transições sem emenda e efeitos sonoros sincronizados. Me surpreenda.
 
-Congele por um instante no primeiro aperto do botão. Corte para o controlador e mostre com um rótulo o que mudou antes do segundo aperto.</pre><p><b>Segundo pedido, para ajustar:</b> Congele por um instante no primeiro aperto do botão. Corte para o controlador e mostre com um rótulo o que mudou antes do segundo aperto.</p></details>
+Congele por um instante no primeiro aperto do botão. Corte para o controlador e mostre com um rótulo o que mudou antes do segundo aperto.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copiar este pedido</button></p><p><b>Segundo pedido, para ajustar:</b> Liste cada afirmação do vídeo e diga se vale para todo elevador ou só para alguns. Corrija a fala e a legenda do que não for geral.</p></details>
 </div>
 </article>
 <article class="jeito-l" id="d10">
-<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" role="img" aria-label="Seis momentos do resultado: Casa para explorar andando"><img src="assets/q/10-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/10-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/10-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/10-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/10-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/10-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
+<div class="scan" data-cena="6" data-ms="900"><div class="ctl"><span>Quadros do resultado</span><button type="button" data-btn>Pausar</button></div><div class="tela" style="background-image:url(assets/q/10-0.jpg)" role="img" aria-label="Seis momentos do resultado: Casa para explorar andando"><img src="assets/q/10-0.jpg" alt="" width="640" height="360" loading="lazy" data-at="0"><img src="assets/q/10-1.jpg" alt="" width="640" height="360" loading="lazy" data-at="1"><img src="assets/q/10-2.jpg" alt="" width="640" height="360" loading="lazy" data-at="2"><img src="assets/q/10-3.jpg" alt="" width="640" height="360" loading="lazy" data-at="3"><img src="assets/q/10-4.jpg" alt="" width="640" height="360" loading="lazy" data-at="4"><img src="assets/q/10-5.jpg" alt="" width="640" height="360" loading="lazy" data-at="5"></div></div>
 <div class="jl-txt">
 <p class="num">Pedido 10</p>
 <h3>Casa para explorar andando</h3>
 <p class="bom">Você anda até a casa, abre a porta e explora por dentro.</p>
 <p>É uma visita em terceira pessoa, com sala, cozinha e varanda para o mar. Em curva fechada o pé ainda desliza, e a mão pode não encostar na maçaneta.</p>
 <p class="analogia"><b>Onde usar:</b> Visita virtual para um anúncio de imóvel. <b>Como conferir:</b> Teste escada, portas e se a câmera atravessa parede.</p>
-<ul class="chips"><li>26,3 min para ficar pronto</li><li>raciocínio Extra High</li></ul>
+<ul class="chips"><li>26,3 min para ficar pronto</li><li>nível de raciocínio: Extra High</li></ul>
 <div class="acoes"><a class="btn" href="../kit/../demos/10-casa/">Entrar na casa</a> <a class="btn ghost" href="../kit/../demos/10-casa/video.mp4">Ver o vídeo</a></div>
-<details class="ver"><summary>Ver o pedido inteiro</summary><pre>Crie um jogo 3D em terceira pessoa que roda no navegador, com uma única casa à beira d&#x27;água como cenário inteiro. Casa de madeira turquesa gasta pelo tempo, elevada, com varanda, escada, palmeiras, carro antigo, moto e o mar em volta; lugar inventado no litoral brasileiro. Movimento de personagem convincente, câmera em terceira pessoa suave, interiores mobiliados que dá para explorar, portas que abrem e colisão correta. Texturas realistas, boa iluminação, reflexo na água, palmeiras ao vento e sol de fim de tarde. Dedique tudo a essa propriedade. No demo.mp4: andar até a casa, subir a escada, abrir a porta e passear por dentro. Me surpreenda.
+<details class="ver"><summary>Ver e copiar o pedido inteiro</summary><pre>Crie um jogo 3D em terceira pessoa que roda no navegador, com uma única casa à beira d&#x27;água como cenário inteiro. Casa de madeira turquesa gasta pelo tempo, elevada, com varanda, escada, palmeiras, carro antigo, moto e o mar em volta; lugar inventado no litoral brasileiro. Movimento de personagem convincente, câmera em terceira pessoa suave, interiores mobiliados que dá para explorar, portas que abrem e colisão correta. Texturas realistas, boa iluminação, reflexo na água, palmeiras ao vento e sol de fim de tarde. Dedique tudo a essa propriedade. Grave um vídeo curto: andar até a casa, subir a escada, abrir a porta e passear por dentro. Me surpreenda.
 
-Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das paredes e teste o caminho inteiro, da entrada até a varanda.</pre><p><b>Segundo pedido, para ajustar:</b> Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das paredes e teste o caminho inteiro, da entrada até a varanda.</p></details>
+Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das paredes e teste o caminho inteiro, da entrada até a varanda.
+
+Regras:
+- Trabalhe só nesta pasta. Use apenas nomes, marcas e personagens originais ou meus.
+- Se faltar um programa, explique qual e peça permissão antes de instalar.
+- Antes de dizer que terminou, abra o resultado e olhe. Se for vídeo, extraia alguns quadros e confira um por um. Corrija tela vazia, texto cortado e controle que não responde.
+- No fim, diga como eu abro o resultado e o que ficou fraco.</pre><p><button class="btn ghost cop" type="button" onclick="var b=this;navigator.clipboard.writeText(b.closest('.ver').querySelector('pre').textContent).then(function(){b.classList.add('feito');setTimeout(function(){b.classList.remove('feito')},2500)})">Copiar este pedido</button></p><p><b>Segundo pedido, para ajustar:</b> Corrija os pés que deslizam nas curvas e na escada e a mão que não encosta na maçaneta. Grave de novo o caminho da entrada até a varanda.</p></details>
 </div>
 </article>
 </div>
@@ -572,7 +632,7 @@ Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das
 <p class="sub">Não igual. O mesmo pedido pode dar um resultado diferente a cada vez.</p>
 <div class="duas">
 <div class="bloco"><h3>O que muda</h3><p>As cenas, as cores e as surpresas. No filme de lançamento, o Astra inventou arraias de luz que ninguém pediu.</p></div>
-<div class="bloco"><h3>O que ajuda a acertar</h3><p>Diga o formato, a duração e o que conferir. Os pedidos do kit já trazem isso.</p></div>
+<div class="bloco"><h3>O que ajuda a acertar</h3><p>Diga o formato e o que conferir. Em vídeo, diga também a duração. Depois use o segundo pedido.</p></div>
 </div>
 <p class="analogia"><b>Como no dia a dia:</b> a mesma receita na mão de dois cozinheiros. O prato é o mesmo, o tempero muda.</p>
 </div>
@@ -586,7 +646,7 @@ Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das
 <div class="bloco">
 <h3>Você precisa de</h3>
 <ul class="lista sim">
-<li><div><strong>Codex com o GPT-6.3 Astra.</strong><span>É o programa da OpenAI. O modelo disponível e o limite de uso dependem do seu plano.</span></div></li>
+<li><div><strong>Codex com o GPT-6.3 Astra.</strong><span>É o programa da OpenAI em que a IA cria arquivos no seu computador. O modelo disponível e o limite de uso dependem do seu plano.</span></div></li>
 <li><div><strong>Blender, para os pedidos 2, 6 e 8.</strong><span>É um programa gratuito de 3D. Os outros sete não precisam dele.</span></div></li>
 <li><div><strong>Um computador com folga.</strong><span>As cenas em 3D pesam. Rodamos num Linux com placa de vídeo.</span></div></li>
 </ul>
@@ -606,7 +666,7 @@ Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das
 <p class="kicker">Na prática</p>
 <h2>Para começar, cole este pedido no Codex</h2>
 <ol class="tres">
-<li><p>Crie uma pasta vazia e abra o Codex nela, com o GPT-6.3 Astra.</p></li>
+<li><p>Abra o <a href="https://openai.com/codex/" target="_blank" rel="noopener">Codex</a> e entre com a sua conta da OpenAI. Na caixa de mensagem, escolha uma pasta vazia e, ao lado do botão de enviar, o modelo GPT-6.3 Astra e o nível de raciocínio.</p></li>
 <li><p>Cole o pedido abaixo. A IA ajuda você a escolher e a trocar o tema pelo seu.</p></li>
 <li><p>Diga sim ao texto final e deixe a IA trabalhar. Depois confira o resultado com o teste indicado.</p></li>
 </ol>
@@ -639,12 +699,12 @@ Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das
 <p class="kicker">Medido</p>
 <h2>O que aconteceu quando rodamos os dez</h2>
 <div class="numeros">
-<div class="numero"><b>10 de 10</b><span>pedidos entregaram vídeo na primeira rodada. Conferimos amostras de quadros de todos.</span></div>
+<div class="numero"><b>10 de 10</b><span>entregaram o resultado na primeira rodada. Cada pedido rodou junto com regras que mandavam gravar, olhar os quadros e corrigir.</span></div>
 <div class="numero"><b>13 a 28 min</b><span>foi o tempo de cada um. Somados, deram 3 horas e 31 minutos.</span></div>
 <div class="numero"><b>36% → 45%</b><span>foi quanto andou o limite semanal da nossa conta do Codex durante os testes.</span></div>
 <div class="numero"><b>4 de 4</b><span>projetos interativos abriram no navegador, sem erro, a partir de uma cópia nova do kit.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">Rodada de 13/12/2026, com o GPT-6.3 Astra no Codex; teste dos interativos em 14/12/2026. Tempos em <a href="https://github.com/inematds/10-criative-astra63/blob/main/medidas.json" target="_blank" rel="noopener">medidas.json</a>. Os pontos fracos de cada um estão no arquivo NOTAS.md da pasta dele.</p>
+<p class="sub" style="font-size:.93rem">Rodada de 13/12/2026, com o GPT-6.3 Astra no Codex; teste dos interativos em 14/12/2026. Tempos em <a href="https://github.com/inematds/10-criative-astra63/blob/main/medidas.json" target="_blank" rel="noopener">medidas.json</a>. Os textos exatos do teste estão na pasta prompts e as regras, em ferramentas/regras.txt. Nos pedidos que você copia aqui, adaptamos o texto para usar a sua imagem e o seu nome e pusemos as regras no final; essa versão ainda não passou por uma nova rodada. Os pontos fracos de cada resultado estão no arquivo NOTAS.md da pasta dele.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -661,7 +721,7 @@ Diminua a velocidade do personagem perto das portas. Mantenha a câmera fora das
 
 <section class="fecho"><div class="wrap">
 <h2>Qual ideia sua está parada porque você não sabe programar?</h2>
-<p>Os dez pedidos são grátis no inema.club, direto na internet.</p>
+<p>Os dez pedidos são grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
 </div></section>
 

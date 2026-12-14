@@ -86,5 +86,15 @@
    "video_s": 38.0,
    "joga": true
   }
- ]
+ ],
+ "teste_interativos": {
+  "data": "2026-12-14",
+  "como": "clone novo do repositório, servidor local, Chromium",
+  "abriram_sem_erro": [
+   "01-corrida",
+   "05-site",
+   "07-console",
+   "10-casa"
+  ]
+ }
 }
