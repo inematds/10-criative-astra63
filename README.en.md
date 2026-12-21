@@ -14,7 +14,7 @@ Full guide: **https://inematds.github.io/10-criative-astra63/guia/en/**
 
 Open in the browser: [racing](https://inematds.github.io/10-criative-astra63/demos/01-corrida/) · [website](https://inematds.github.io/10-criative-astra63/demos/05-site/) · [console](https://inematds.github.io/10-criative-astra63/demos/07-console/) · [house](https://inematds.github.io/10-criative-astra63/demos/10-casa/)
 
-<!-- VIDEO: 10-criative-astra63 -->
+🎬 Video: https://www.youtube.com/watch?v=UEtRI4R38qs
 
 ## Start here
 

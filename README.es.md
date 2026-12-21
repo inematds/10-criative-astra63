@@ -14,7 +14,7 @@ Guía completa: **https://inematds.github.io/10-criative-astra63/guia/es/**
 
 Abrir en el navegador: [carrera](https://inematds.github.io/10-criative-astra63/demos/01-corrida/) · [sitio web](https://inematds.github.io/10-criative-astra63/demos/05-site/) · [consola](https://inematds.github.io/10-criative-astra63/demos/07-console/) · [casa](https://inematds.github.io/10-criative-astra63/demos/10-casa/)
 
-<!-- VIDEO: 10-criative-astra63 -->
+🎬 Video: https://www.youtube.com/watch?v=UEtRI4R38qs
 
 ## Empieza por aquí
 
