@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "UEtRI4R38qs",
+   "tipo": "short",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "",
+   "data": "2026-12-21",
+   "canal": "",
+   "fonte": "manual"
+  },
+  {
+   "id": "vRTIrQYai4U",
+   "titulo": "Sua ideia parada vira jogo, filme ou site com um texto | 10 Criative Astra 6.3",
+   "data": "2026-12-18",
+   "canal": "",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "fonte": "manual"
+  }
+ ]
+}
