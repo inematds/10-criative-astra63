@@ -20,6 +20,27 @@ Open in the browser: [racing](https://inematds.github.io/10-criative-astra63/dem
 
 Open [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copy a prompt and paste it into Codex, in an empty folder. Swap the theme for your own. The exact texts from our test are in `prompts/` and ran together with `ferramentas/regras.txt`; the ones in the kit were adapted for your image and your name.
 
+## What’s in the kit
+
+This kit helps you turn your idea into a game, film, drawing, website, or 3D scene with Codex. It includes ten prompts ready to copy and the result of each one from our tests. Here’s what you get:
+
+**What's in the kit**
+
+- **[All 10 prompts, ready to copy (in Portuguese)](kit/PEDIDOS.md)**: ask the AI to create a game, film, drawing, website, or 3D scene. Swap in your own topic and paste the prompt into Codex.
+- **[A guide for each prompt](prompts/ficha.json)**: lists the reasoning level, what to attach, an idea for using it with a client, and a test to check the result.
+- **[A follow-up prompt to fine-tune each result (in Portuguese)](kit/PEDIDOS.md)**: asks for one improvement to the first result, such as slowing down the other racers in the game or the voice in the video.
+- **[Two games you can play in your browser](demos/01-corrida)**: includes a race that turns 2D mid-lap and a seaside house to explore, with the code for both.
+- **[Two 3D websites](demos/07-console)**: includes a delivery website and a game console that opens up to show its parts and comes with two minigames, with the code for both sites.
+- **[Six results you can watch](demos/02-massinha/video.mp4)**: shows clay animation, a launch, comedy, a 3D room, ancient Egypt, and pixel art in videos that run from 21 to 45 seconds.
+
+**What else is included**
+
+- **[The exact prompts we tested](prompts)**: includes all ten prompts exactly as we ran them, before they were adapted for your name and image.
+- **[Notes on each result (in Portuguese)](demos/01-corrida/NOTAS.md)**: explains what each prompt created and how to open or recreate the result.
+- **[Timings from our tests](medidas.json)**: shows how many minutes each prompt took on our machine and which reasoning level we used.
+- **[Playbook](PLAYBOOK.en.md)**: walks you through rerunning the tests from scratch, including which programs to use, how to set up folders, which rules to follow, and how to check and fine-tune the results.
+- **[Scripts from our tests](ferramentas)**: run the prompts in Codex and add up the times. We built them for our machine, so you'll need to adapt them for yours.
+
 ## The process, from start to finish
 
 | # | Step | Command | Who does it |

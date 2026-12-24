@@ -20,6 +20,27 @@ Abrir en el navegador: [carrera](https://inematds.github.io/10-criative-astra63/
 
 Abre [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copia un pedido y pégalo en Codex, en una carpeta vacía. Cambia el tema por el tuyo. Los textos exactos de nuestra prueba están en `prompts/` y se ejecutaron junto con `ferramentas/regras.txt`; los del kit se adaptaron para tu imagen y tu nombre.
 
+## Qué incluye el kit
+
+Este kit te ayuda a convertir tu idea en un juego, una película, un dibujo, un sitio web o una escena en 3D con Codex, a partir de diez instrucciones listas para copiar y del resultado de cada una en nuestras pruebas. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Las 10 instrucciones para copiar (en portugués)](kit/PEDIDOS.md)**: le piden a la IA que cree un juego, una película, un dibujo, un sitio web o una escena en 3D. Cambia el tema por el tuyo y pega la instrucción en Codex.
+- **[Ficha de cada instrucción](prompts/ficha.json)**: indica el nivel de razonamiento, qué archivos adjuntar, una idea de uso con clientes y una prueba para revisar el resultado.
+- **[Segunda instrucción de ajuste (en portugués)](kit/PEDIDOS.md)**: pide un ajuste al primer resultado, como hacer que los rivales vayan más lento en el juego o que la voz hable más despacio en el video.
+- **[Dos juegos para usar en el navegador](demos/01-corrida)**: incluyen una carrera que pasa a 2D en plena vuelta y una casa junto al mar para explorar, ambos con su código.
+- **[Dos sitios web en 3D](demos/07-console)**: incluyen un sitio de entregas y una consola que se desarma en piezas y tiene dos minijuegos, ambos con su código.
+- **[Seis resultados en video](demos/02-massinha/video.mp4)**: muestran animación con plastilina, un lanzamiento, comedia, una habitación en 3D, el Antiguo Egipto y pixel art en videos de 21 a 45 segundos.
+
+**Qué más incluye**
+
+- **[Textos exactos de las pruebas](prompts)**: conservan las diez instrucciones tal como las probamos, antes de adaptarlas para que uses tu nombre y tu imagen.
+- **[Notas de cada resultado (en portugués)](demos/01-corrida/NOTAS.md)**: explican qué se creó con cada instrucción y cómo abrir o volver a crear el resultado.
+- **[Tiempos medidos](medidas.json)**: muestran cuántos minutos tardó cada instrucción en nuestra computadora y qué nivel de razonamiento usamos.
+- **[Playbook](PLAYBOOK.es.md)**: te guía para repetir las pruebas desde cero e incluye los programas, las carpetas, las reglas y los pasos para revisar y ajustar los resultados.
+- **[Scripts de las pruebas](ferramentas)**: ejecutan las instrucciones en Codex y suman los tiempos. Los preparamos para nuestra computadora, así que tendrás que adaptarlos a la tuya.
+
 ## El proceso, de principio a fin
 
 | # | Paso | Comando | Quién lo hace |

@@ -20,6 +20,27 @@ Abrir no navegador: [corrida](https://inematds.github.io/10-criative-astra63/dem
 
 Abra [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copie um pedido e cole no Codex, numa pasta vazia. Troque o tema pelo seu. Os textos exatos do nosso teste estão em `prompts/` e rodaram junto com `ferramentas/regras.txt`; os do kit foram adaptados para a sua imagem e o seu nome.
 
+## O que vem no kit
+
+Este kit serve para transformar a sua ideia em jogo, filme, desenho, site ou cena em 3D com o Codex, a partir de dez pedidos prontos e do resultado que cada um deu no nosso teste. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Os 10 pedidos para copiar](kit/PEDIDOS.md)**: pedem à IA jogo, filme, desenho, site ou cena em 3D; você troca o tema e cola no Codex.
+- **[Ficha de cada pedido](prompts/ficha.json)**: mostra o nível de raciocínio, o que anexar, um uso com cliente e um teste para conferir.
+- **[Segundo pedido, de ajuste](kit/PEDIDOS.md)**: pede uma melhoria no primeiro resultado, como rivais mais lentos no jogo ou voz mais devagar no vídeo.
+- **[Dois jogos no navegador](demos/01-corrida)**: traz uma corrida que vira 2D no meio da volta e uma casa à beira-mar para explorar, com o código.
+- **[Dois sites em 3D](demos/07-console)**: traz um site de entregas e um console que se abre em peças e tem dois joguinhos, com o código.
+- **[Seis resultados em vídeo](demos/02-massinha/video.mp4)**: mostra massinha, lançamento, comédia, sala em 3D, Egito Antigo e pixel art, de 21 a 45 segundos.
+
+**O que vem junto**
+
+- **[Textos exatos do teste](prompts)**: guarda os dez pedidos como foram rodados, antes da adaptação para o seu nome e a sua imagem.
+- **[Notas de cada resultado](demos/01-corrida/NOTAS.md)**: explica o que foi criado em cada pedido e como abrir ou refazer.
+- **[Tempos medidos](medidas.json)**: mostra quantos minutos cada pedido levou na nossa máquina e o nível de raciocínio usado.
+- **[Playbook](PLAYBOOK.md)**: ensina a refazer a rodada do zero: programas, pastas, regras, conferência e ajuste.
+- **[Scripts da rodada](ferramentas)**: rodam os pedidos no Codex e somam os tempos; foram feitos para a nossa máquina e pedem adaptação na sua.
+
 ## O processo, do início ao fim
 
 | # | Passo | Comando | Quem faz |
