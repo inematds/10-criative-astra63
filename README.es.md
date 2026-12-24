@@ -20,6 +20,13 @@ Abrir en el navegador: [carrera](https://inematds.github.io/10-criative-astra63/
 
 Abre [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copia un pedido y pégalo en Codex, en una carpeta vacía. Cambia el tema por el tuyo. Los textos exactos de nuestra prueba están en `prompts/` y se ejecutaron junto con `ferramentas/regras.txt`; los del kit se adaptaron para tu imagen y tu nombre.
 
+## Cuánto cuesta
+
+La guía y el kit son gratis, y ver los resultados no cuesta nada. Para crear el tuyo, necesitas Codex, con una cuenta de OpenAI que dé acceso al modelo indicado. Cada instrucción consume el límite de tu plan. El kit no usa clave de API. Revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Codex escribe el código, arma el juego, la película o el sitio, revisa y corrige. Todo eso consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** Blender, gratuito, hace el 3D de las instrucciones 2, 6 y 8. Los juegos y sitios listos se abren en el navegador. Eso no consume IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a convertir tu idea en un juego, una película, un dibujo, un sitio web o una escena en 3D con Codex, a partir de diez instrucciones listas para copiar y del resultado de cada una en nuestras pruebas. Para eso, recibes lo siguiente:

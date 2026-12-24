@@ -20,6 +20,13 @@ Open in the browser: [racing](https://inematds.github.io/10-criative-astra63/dem
 
 Open [`kit/PEDIDOS.md`](kit/PEDIDOS.md), copy a prompt and paste it into Codex, in an empty folder. Swap the theme for your own. The exact texts from our test are in `prompts/` and ran together with `ferramentas/regras.txt`; the ones in the kit were adapted for your image and your name.
 
+## How much it costs
+
+The guide and the kit are free, and looking at the results costs nothing. To create your own, you need Codex, with an OpenAI account that gives you access to the model listed. Each prompt uses up part of your plan's limit. The kit doesn't use an API key. Check the pricing on the official site.
+
+- **🧠 AI:** Codex writes the code, builds the game, the film, or the site, checks it, and fixes it. All of that uses up your plan's limit.
+- **⚙️ Software, no AI:** Blender, which is free, handles the 3D for prompts 2, 6, and 8. Finished games and sites open in your browser. This doesn't use any AI.
+
 ## What’s in the kit
 
 This kit helps you turn your idea into a game, film, drawing, website, or 3D scene with Codex. It includes ten prompts ready to copy and the result of each one from our tests. Here’s what you get:
